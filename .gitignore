@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+.env
+.env.*
+!.env.example
+*.py[cod]
+models/
+*.gguf
+whatsapp_bridge/node_modules/
+whatsapp_bridge/auth_info/
+throwaway/
+me5-om.pdf
+eval/raft/

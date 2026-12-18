@@ -1,0 +1,4109 @@
+{
+  "dataset": "Dell PowerVault ME5 Owner's Manual Benchmark",
+  "llm_model": "maintidoc-qwen-ft",
+  "vision_model": "qwen3.5:latest",
+  "retrieval": {
+    "dense": {
+      "count": 45,
+      "recall_at_1": 0.733,
+      "recall_at_5": 0.933,
+      "ndcg_at_5": 0.764,
+      "mrr_at_10": 0.813,
+      "p50_ms": 163.7,
+      "p95_ms": 184.5,
+      "details": [
+        {
+          "id": "ME-01",
+          "category": "specs",
+          "gold_pages": [
+            6,
+            10,
+            11,
+            48
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.754,
+          "rr10": 1.0,
+          "best_dense": 0.693,
+          "coverage": 0.62,
+          "latency_ms": 29066.2,
+          "top5": [
+            "P48-TAB1(p48)",
+            "P48-TAB2(p48)",
+            "P11-TAB2(p11)",
+            "P10-TAB1-R1(p10)",
+            "P11-TAB1-R2(p11)"
+          ]
+        },
+        {
+          "id": "ME-02",
+          "category": "specs",
+          "gold_pages": [
+            6,
+            7,
+            15,
+            62
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.983,
+          "rr10": 1.0,
+          "best_dense": 0.725,
+          "coverage": 0.88,
+          "latency_ms": 154.3,
+          "top5": [
+            "P15-TXT1(p15)",
+            "P62-TXT4(p62)",
+            "P06-TXT4(p6)",
+            "P16-TXT1(p16)",
+            "P07-TXT1(p7)"
+          ]
+        },
+        {
+          "id": "ME-03",
+          "category": "specs",
+          "gold_pages": [
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.648,
+          "coverage": 0.9,
+          "latency_ms": 160.3,
+          "top5": [
+            "P07-TXT2(p7)",
+            "P07-TXT4(p7)",
+            "P85-TAB1-R67(p85)",
+            "P47-TXT4(p47)",
+            "P11-TXT1(p11)"
+          ]
+        },
+        {
+          "id": "ME-04",
+          "category": "specs",
+          "gold_pages": [
+            142
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.737,
+          "coverage": 0.86,
+          "latency_ms": 156.2,
+          "top5": [
+            "P142-TAB1-R9(p142)",
+            "P142-TAB1-R10(p142)",
+            "P141-TAB3(p141)",
+            "P14-TXT3(p14)",
+            "P18-TXT3(p18)"
+          ]
+        },
+        {
+          "id": "ME-05",
+          "category": "specs",
+          "gold_pages": [
+            80,
+            142
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.613,
+          "rr10": 1.0,
+          "best_dense": 0.7,
+          "coverage": 0.86,
+          "latency_ms": 176.6,
+          "top5": [
+            "P142-TAB2-R1(p142)",
+            "P111-TAB1-R265(p111)",
+            "P110-TAB1-R264(p110)",
+            "P142-TAB3-R2(p142)",
+            "P08-TXT4(p8)"
+          ]
+        },
+        {
+          "id": "ME-06",
+          "category": "specs",
+          "gold_pages": [
+            139
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.591,
+          "coverage": 1.0,
+          "latency_ms": 170.6,
+          "top5": [
+            "P139-TAB2(p139)",
+            "P48-TXT3(p48)",
+            "P48-TXT4(p48)",
+            "P140-TXT2(p140)",
+            "P48-TAB2(p48)"
+          ]
+        },
+        {
+          "id": "ME-07",
+          "category": "specs",
+          "gold_pages": [
+            140
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.431,
+          "rr10": 0.25,
+          "best_dense": 0.68,
+          "coverage": 0.75,
+          "latency_ms": 163.8,
+          "top5": [
+            "FIG-26(p22)",
+            "FIG-33(p32)",
+            "P48-TAB1(p48)",
+            "P140-TXT5(p140)",
+            "P48-TAB2(p48)"
+          ]
+        },
+        {
+          "id": "ME-08",
+          "category": "specs",
+          "gold_pages": [
+            143
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.697,
+          "coverage": 0.78,
+          "latency_ms": 173.3,
+          "top5": [
+            "P143-TAB3(p143)",
+            "P144-TAB1-R6(p144)",
+            "P144-TAB1-R5(p144)",
+            "FIG-20(p17)",
+            "P18-TXT1(p18)"
+          ]
+        },
+        {
+          "id": "ME-09",
+          "category": "specs",
+          "gold_pages": [
+            11,
+            48
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.264,
+          "rr10": 0.25,
+          "best_dense": 0.663,
+          "coverage": 0.62,
+          "latency_ms": 159.8,
+          "top5": [
+            "FIG-26(p22)",
+            "FIG-33(p32)",
+            "P42-TXT2(p42)",
+            "P48-TAB1(p48)",
+            "P48-TAB2(p48)"
+          ]
+        },
+        {
+          "id": "ME-10",
+          "category": "specs",
+          "gold_pages": [
+            39,
+            40
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.387,
+          "rr10": 0.5,
+          "best_dense": 0.586,
+          "coverage": 0.78,
+          "latency_ms": 164.4,
+          "top5": [
+            "P142-TAB3(p142)",
+            "P39-TAB3-R1(p39)",
+            "P19-TXT1(p19)",
+            "P07-TXT1(p7)",
+            "P08-TXT4(p8)"
+          ]
+        },
+        {
+          "id": "ME-11",
+          "category": "leds",
+          "gold_pages": [
+            20,
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.761,
+          "coverage": 0.9,
+          "latency_ms": 181.0,
+          "top5": [
+            "P20-TAB1(p20)",
+            "P29-TAB1-R3(p29)",
+            "P29-TAB1-R2(p29)",
+            "FIG-31(p28)",
+            "P29-TAB3-R2(p29)"
+          ]
+        },
+        {
+          "id": "ME-12",
+          "category": "leds",
+          "gold_pages": [
+            22,
+            33
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.747,
+          "coverage": 0.78,
+          "latency_ms": 159.8,
+          "top5": [
+            "P33-TAB1-R3(p33)",
+            "P22-TAB1-R3(p22)",
+            "P22-TAB1-R1(p22)",
+            "P33-TAB1-R1(p33)",
+            "P64-TXT1(p64)"
+          ]
+        },
+        {
+          "id": "ME-13",
+          "category": "leds",
+          "gold_pages": [
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.754,
+          "coverage": 0.9,
+          "latency_ms": 165.7,
+          "top5": [
+            "P29-TAB2(p29)",
+            "P39-TAB2(p39)",
+            "P30-TAB1-R4(p30)",
+            "P30-TAB1-R8(p30)",
+            "FIG-13(p14)"
+          ]
+        },
+        {
+          "id": "ME-14",
+          "category": "leds",
+          "gold_pages": [
+            31
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.715,
+          "coverage": 0.8,
+          "latency_ms": 181.1,
+          "top5": [
+            "P30-TXT2(p30)",
+            "FIG-32(p31)",
+            "P31-TAB1(p31)",
+            "FIG-45(p51)",
+            "FIG-50(p53)"
+          ]
+        },
+        {
+          "id": "ME-15",
+          "category": "leds",
+          "gold_pages": [
+            22,
+            33
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.783,
+          "coverage": 1.0,
+          "latency_ms": 158.6,
+          "top5": [
+            "P33-TAB1-R5(p33)",
+            "P22-TAB1-R5(p22)",
+            "P25-TAB1(p25)",
+            "P24-TXT5(p24)",
+            "P24-TXT4(p24)"
+          ]
+        },
+        {
+          "id": "ME-16",
+          "category": "leds",
+          "gold_pages": [
+            23,
+            34
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.685,
+          "coverage": 0.8,
+          "latency_ms": 168.2,
+          "top5": [
+            "P34-TAB2(p34)",
+            "P23-TAB3(p23)",
+            "P34-TXT1(p34)",
+            "P23-TXT3(p23)",
+            "FIG-29(p23)"
+          ]
+        },
+        {
+          "id": "ME-17",
+          "category": "leds",
+          "gold_pages": [
+            35
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.798,
+          "coverage": 0.9,
+          "latency_ms": 184.1,
+          "top5": [
+            "P35-TAB2(p35)",
+            "P36-TAB1-R6(p36)",
+            "P36-TAB1-R8(p36)",
+            "P36-TAB1-R4(p36)",
+            "P36-TAB1-R7(p36)"
+          ]
+        },
+        {
+          "id": "ME-18",
+          "category": "leds",
+          "gold_pages": [
+            32
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.754,
+          "coverage": 0.91,
+          "latency_ms": 183.6,
+          "top5": [
+            "P32-TAB1-R7(p32)",
+            "P32-TAB1-R6(p32)",
+            "P34-TAB3(p34)",
+            "P24-TAB1(p24)",
+            "P22-TAB1-R10(p22)"
+          ]
+        },
+        {
+          "id": "ME-19",
+          "category": "leds",
+          "gold_pages": [
+            38
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.751,
+          "coverage": 0.9,
+          "latency_ms": 180.9,
+          "top5": [
+            "P38-TAB1-R10(p38)",
+            "P38-TAB1-R12(p38)",
+            "P37-TAB2(p37)",
+            "P38-TXT1(p38)",
+            "P38-TAB1-R14(p38)"
+          ]
+        },
+        {
+          "id": "ME-20",
+          "category": "leds",
+          "gold_pages": [
+            25
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.79,
+          "coverage": 0.91,
+          "latency_ms": 192.2,
+          "top5": [
+            "P25-TAB1-R1(p25)",
+            "P25-TAB1-R2(p25)",
+            "P25-TXT3(p25)",
+            "P83-TAB1-R51(p83)",
+            "P24-TXT5(p24)"
+          ]
+        },
+        {
+          "id": "ME-21",
+          "category": "events",
+          "gold_pages": [
+            82
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.431,
+          "rr10": 0.25,
+          "best_dense": 0.59,
+          "coverage": 0.6,
+          "latency_ms": 138.3,
+          "top5": [
+            "P85-TAB1-R65(p85)",
+            "P81-TAB1-R39(p81)",
+            "P127-TAB1-R358(p127)",
+            "P82-TAB1-R45(p82)",
+            "P83-TAB1-R49(p83)"
+          ]
+        },
+        {
+          "id": "ME-22",
+          "category": "events",
+          "gold_pages": [
+            120,
+            121
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.613,
+          "rr10": 1.0,
+          "best_dense": 0.697,
+          "coverage": 0.88,
+          "latency_ms": 163.3,
+          "top5": [
+            "P120-TAB1-R327(p120)",
+            "P93-TAB1-R129(p93)",
+            "P120-TAB1-R328(p120)",
+            "P106-TAB1-R234(p106)",
+            "P89-TAB1-R100(p89)"
+          ]
+        },
+        {
+          "id": "ME-23",
+          "category": "events",
+          "gold_pages": [
+            90,
+            91
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.591,
+          "coverage": 0.62,
+          "latency_ms": 158.8,
+          "top5": [
+            "P90-TAB1-R109(p90)",
+            "P130-TAB1-R384(p130)",
+            "P112-TAB1-R273(p112)",
+            "P91-TAB1-R110(p91)",
+            "P93-TAB1-R131(p93)"
+          ]
+        },
+        {
+          "id": "ME-24",
+          "category": "events",
+          "gold_pages": [
+            108,
+            109
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.638,
+          "coverage": 0.67,
+          "latency_ms": 140.2,
+          "top5": [
+            "P109-TAB1-R253(p109)",
+            "P109-TAB1-R251(p109)",
+            "P108-TAB1-R250(p108)",
+            "P109-TAB1-R252(p109)",
+            "P108-TAB1-R248(p108)"
+          ]
+        },
+        {
+          "id": "ME-25",
+          "category": "events",
+          "gold_pages": [
+            86,
+            87
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.687,
+          "coverage": 0.5,
+          "latency_ms": 174.2,
+          "top5": [
+            "P86-TAB1-R83(p86)",
+            "P86-TAB1-R82(p86)",
+            "P87-TAB1-R84(p87)",
+            "P91-TAB1-R112(p91)",
+            "P87-TAB1-R89(p87)"
+          ]
+        },
+        {
+          "id": "ME-26",
+          "category": "events",
+          "gold_pages": [
+            133
+          ],
+          "hit1": 0,
+          "hit5": 0,
+          "ndcg5": 0.0,
+          "rr10": 0.0,
+          "best_dense": 0.504,
+          "coverage": 0.4,
+          "latency_ms": 142.6,
+          "top5": [
+            "P82-TAB1-R47(p82)",
+            "P126-TAB1-R356(p126)",
+            "P127-TAB1-R357(p127)",
+            "P108-TAB1-R244(p108)",
+            "P109-TAB1-R251(p109)"
+          ]
+        },
+        {
+          "id": "ME-27",
+          "category": "events",
+          "gold_pages": [
+            114,
+            115
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.69,
+          "coverage": 0.8,
+          "latency_ms": 162.1,
+          "top5": [
+            "P115-TAB1-R287(p115)",
+            "P82-TAB1-R45(p82)",
+            "P114-TAB1-R286(p114)",
+            "P75-TAB1(p75)",
+            "P88-TAB1-R95(p88)"
+          ]
+        },
+        {
+          "id": "ME-28",
+          "category": "events",
+          "gold_pages": [
+            103
+          ],
+          "hit1": 0,
+          "hit5": 0,
+          "ndcg5": 0.0,
+          "rr10": 0.0,
+          "best_dense": 0.557,
+          "coverage": 0.67,
+          "latency_ms": 151.5,
+          "top5": [
+            "P98-TAB1-R164(p98)",
+            "P104-TAB1-R213(p104)",
+            "P119-TAB1-R316(p119)",
+            "P75-TAB1(p75)",
+            "P113-TAB1-R274(p113)"
+          ]
+        },
+        {
+          "id": "ME-29",
+          "category": "events",
+          "gold_pages": [
+            111
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.635,
+          "coverage": 0.8,
+          "latency_ms": 137.9,
+          "top5": [
+            "P111-TAB1-R268(p111)",
+            "P108-TAB1-R244(p108)",
+            "P101-TAB1-R192(p101)",
+            "P104-TAB1-R209(p104)",
+            "P108-TAB1-R248(p108)"
+          ]
+        },
+        {
+          "id": "ME-30",
+          "category": "events",
+          "gold_pages": [
+            97
+          ],
+          "hit1": 0,
+          "hit5": 0,
+          "ndcg5": 0.0,
+          "rr10": 0.1,
+          "best_dense": 0.594,
+          "coverage": 0.4,
+          "latency_ms": 132.9,
+          "top5": [
+            "P93-TAB1-R131(p93)",
+            "P94-TAB1-R134(p94)",
+            "P86-TAB1-R83(p86)",
+            "P86-TAB1-R82(p86)",
+            "P96-TAB1-R145(p96)"
+          ]
+        },
+        {
+          "id": "ME-31",
+          "category": "figures",
+          "gold_pages": [
+            12
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.764,
+          "coverage": 1.0,
+          "latency_ms": 165.6,
+          "top5": [
+            "FIG-09(p12)",
+            "P13-TXT1(p13)",
+            "FIG-10(p13)",
+            "FIG-16(p16)",
+            "P12-TXT4(p12)"
+          ]
+        },
+        {
+          "id": "ME-32",
+          "category": "figures",
+          "gold_pages": [
+            13
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.431,
+          "rr10": 0.25,
+          "best_dense": 0.661,
+          "coverage": 0.71,
+          "latency_ms": 147.9,
+          "top5": [
+            "P21-TXT1(p21)",
+            "FIG-33(p32)",
+            "FIG-26(p22)",
+            "FIG-11(p13)",
+            "P11-TXT1(p11)"
+          ]
+        },
+        {
+          "id": "ME-33",
+          "category": "figures",
+          "gold_pages": [
+            14
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.677,
+          "coverage": 0.71,
+          "latency_ms": 156.3,
+          "top5": [
+            "FIG-13(p14)",
+            "P11-TXT5(p11)",
+            "P14-TXT1(p14)",
+            "FIG-09(p12)",
+            "P11-TXT1(p11)"
+          ]
+        },
+        {
+          "id": "ME-34",
+          "category": "figures",
+          "gold_pages": [
+            16
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.757,
+          "coverage": 0.88,
+          "latency_ms": 154.9,
+          "top5": [
+            "FIG-17(p16)",
+            "FIG-16(p16)",
+            "P16-TXT1(p16)",
+            "P14-TXT3(p14)",
+            "FIG-06(p10)"
+          ]
+        },
+        {
+          "id": "ME-35",
+          "category": "figures",
+          "gold_pages": [
+            14
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.668,
+          "coverage": 0.6,
+          "latency_ms": 143.3,
+          "top5": [
+            "FIG-13(p14)",
+            "P12-TXT4(p12)",
+            "P30-TAB1-R8(p30)",
+            "P30-TAB1-R4(p30)",
+            "P14-TXT2(p14)"
+          ]
+        },
+        {
+          "id": "ME-36",
+          "category": "figures",
+          "gold_pages": [
+            20,
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.741,
+          "coverage": 0.91,
+          "latency_ms": 179.0,
+          "top5": [
+            "P29-TAB1-R3(p29)",
+            "P20-TAB1-R3(p20)",
+            "P29-TAB3(p29)",
+            "P20-TAB1-R1(p20)",
+            "P28-TAB1-R1(p28)"
+          ]
+        },
+        {
+          "id": "ME-37",
+          "category": "safety",
+          "gold_pages": [
+            63
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.737,
+          "coverage": 0.7,
+          "latency_ms": 184.5,
+          "top5": [
+            "P63-TXT2(p63)",
+            "P62-TXT4(p62)",
+            "P07-TXT1(p7)",
+            "P63-TXT3(p63)",
+            "P10-TXT2(p10)"
+          ]
+        },
+        {
+          "id": "ME-38",
+          "category": "safety",
+          "gold_pages": [
+            19,
+            59,
+            60
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.947,
+          "rr10": 1.0,
+          "best_dense": 0.719,
+          "coverage": 0.75,
+          "latency_ms": 161.1,
+          "top5": [
+            "P19-TXT1(p19)",
+            "P60-TXT1(p60)",
+            "P19-TXT2(p19)",
+            "P18-TXT3(p18)",
+            "P59-TXT1(p59)"
+          ]
+        },
+        {
+          "id": "ME-39",
+          "category": "safety",
+          "gold_pages": [
+            19,
+            36,
+            37,
+            124,
+            133
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.553,
+          "rr10": 1.0,
+          "best_dense": 0.721,
+          "coverage": 0.89,
+          "latency_ms": 179.3,
+          "top5": [
+            "P36-TXT3(p36)",
+            "P19-TXT1(p19)",
+            "P18-TXT3(p18)",
+            "P11-TXT4(p11)",
+            "FIG-06(p10)"
+          ]
+        },
+        {
+          "id": "ME-40",
+          "category": "safety",
+          "gold_pages": [
+            49,
+            50,
+            52,
+            54
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.593,
+          "rr10": 0.5,
+          "best_dense": 0.588,
+          "coverage": 0.73,
+          "latency_ms": 160.2,
+          "top5": [
+            "FIG-55(p61)",
+            "P54-TXT2(p54)",
+            "P50-TXT2(p50)",
+            "FIG-54(p60)",
+            "P49-TXT2(p49)"
+          ]
+        },
+        {
+          "id": "ME-41",
+          "category": "safety",
+          "gold_pages": [
+            47,
+            76,
+            77
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.296,
+          "rr10": 0.5,
+          "best_dense": 0.581,
+          "coverage": 0.6,
+          "latency_ms": 173.1,
+          "top5": [
+            "P129-TAB1-R382(p129)",
+            "P76-TAB1-R8(p76)",
+            "P130-TAB1-R384(p130)",
+            "P112-TAB1-R272(p112)",
+            "P75-TAB1-R3(p75)"
+          ]
+        },
+        {
+          "id": "ME-42",
+          "category": "safety",
+          "gold_pages": [
+            8,
+            19
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.613,
+          "rr10": 1.0,
+          "best_dense": 0.688,
+          "coverage": 0.56,
+          "latency_ms": 169.4,
+          "top5": [
+            "P19-TXT1(p19)",
+            "P19-TXT2(p19)",
+            "P59-TXT1(p59)",
+            "P60-TXT1(p60)",
+            "P18-TXT3(p18)"
+          ]
+        },
+        {
+          "id": "ME-43",
+          "category": "clarification",
+          "gold_pages": [
+            20,
+            21,
+            29,
+            30,
+            36,
+            38
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.553,
+          "rr10": 1.0,
+          "best_dense": 0.752,
+          "coverage": 0.78,
+          "latency_ms": 163.5,
+          "top5": [
+            "P36-TAB3-R3(p36)",
+            "P30-TAB1-R6(p30)",
+            "P30-TAB1-R4(p30)",
+            "P30-TAB1-R7(p30)",
+            "P30-TAB1-R8(p30)"
+          ]
+        },
+        {
+          "id": "ME-47",
+          "category": "procedures",
+          "gold_pages": [
+            72
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.687,
+          "coverage": 0.7,
+          "latency_ms": 195.1,
+          "top5": [
+            "P41-TXT4(p41)",
+            "P72-TXT3(p72)",
+            "P43-TXT1(p43)",
+            "P42-TXT2(p42)",
+            "P07-TXT1(p7)"
+          ]
+        },
+        {
+          "id": "ME-48",
+          "category": "procedures",
+          "gold_pages": [
+            41,
+            72
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.698,
+          "coverage": 0.67,
+          "latency_ms": 163.7,
+          "top5": [
+            "P41-TXT4(p41)",
+            "P72-TXT4(p72)",
+            "P72-TXT3(p72)",
+            "P48-TXT1(p48)",
+            "P47-TXT4(p47)"
+          ]
+        }
+      ]
+    },
+    "dense+lexical": {
+      "count": 45,
+      "recall_at_1": 0.867,
+      "recall_at_5": 0.956,
+      "ndcg_at_5": 0.858,
+      "mrr_at_10": 0.913,
+      "p50_ms": 165.7,
+      "p95_ms": 189.9,
+      "details": [
+        {
+          "id": "ME-01",
+          "category": "specs",
+          "gold_pages": [
+            6,
+            10,
+            11,
+            48
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.754,
+          "rr10": 1.0,
+          "best_dense": 0.695,
+          "coverage": 0.62,
+          "latency_ms": 155.5,
+          "top5": [
+            "P48-TAB1(p48)",
+            "P48-TAB2-R4(p48)",
+            "P10-TAB1-R1(p10)",
+            "P11-TAB1-R2(p11)",
+            "P48-TAB2-R1(p48)"
+          ]
+        },
+        {
+          "id": "ME-02",
+          "category": "specs",
+          "gold_pages": [
+            6,
+            7,
+            15,
+            62
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.725,
+          "coverage": 0.88,
+          "latency_ms": 149.6,
+          "top5": [
+            "P62-TXT4(p62)",
+            "P15-TXT1(p15)",
+            "P06-TXT4(p6)",
+            "P07-TXT1(p7)",
+            "P14-TXT3(p14)"
+          ]
+        },
+        {
+          "id": "ME-03",
+          "category": "specs",
+          "gold_pages": [
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.648,
+          "coverage": 0.9,
+          "latency_ms": 151.5,
+          "top5": [
+            "P07-TXT2(p7)",
+            "P07-TXT4(p7)",
+            "P85-TAB1-R67(p85)",
+            "P47-TXT4(p47)",
+            "P63-TXT3(p63)"
+          ]
+        },
+        {
+          "id": "ME-04",
+          "category": "specs",
+          "gold_pages": [
+            142
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.737,
+          "coverage": 0.86,
+          "latency_ms": 151.4,
+          "top5": [
+            "P142-TAB1-R9(p142)",
+            "P142-TAB1-R10(p142)",
+            "P141-TAB3(p141)",
+            "P14-TXT3(p14)",
+            "P18-TXT3(p18)"
+          ]
+        },
+        {
+          "id": "ME-05",
+          "category": "specs",
+          "gold_pages": [
+            80,
+            142
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.7,
+          "coverage": 0.86,
+          "latency_ms": 168.6,
+          "top5": [
+            "P142-TAB2-R1(p142)",
+            "P111-TAB1-R265(p111)",
+            "P110-TAB1-R264(p110)",
+            "P80-TAB1-R28(p80)",
+            "P103-TAB1-R206(p103)"
+          ]
+        },
+        {
+          "id": "ME-06",
+          "category": "specs",
+          "gold_pages": [
+            139
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.591,
+          "coverage": 1.0,
+          "latency_ms": 171.9,
+          "top5": [
+            "P139-TAB2(p139)",
+            "P140-TXT2(p140)",
+            "P139-TXT2(p139)",
+            "P140-TXT5(p140)",
+            "P130-TAB1-R383(p130)"
+          ]
+        },
+        {
+          "id": "ME-07",
+          "category": "specs",
+          "gold_pages": [
+            140
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.68,
+          "coverage": 1.0,
+          "latency_ms": 159.2,
+          "top5": [
+            "FIG-26(p22)",
+            "P140-TXT5(p140)",
+            "FIG-33(p32)",
+            "P140-TAB2-R1(p140)",
+            "P139-TXT5(p139)"
+          ]
+        },
+        {
+          "id": "ME-08",
+          "category": "specs",
+          "gold_pages": [
+            143
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.697,
+          "coverage": 0.89,
+          "latency_ms": 164.3,
+          "top5": [
+            "P143-TAB3(p143)",
+            "P17-TXT2(p17)",
+            "P144-TAB1-R5(p144)",
+            "P143-TAB2-R2(p143)",
+            "P144-TAB1-R6(p144)"
+          ]
+        },
+        {
+          "id": "ME-09",
+          "category": "specs",
+          "gold_pages": [
+            11,
+            48
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.613,
+          "rr10": 1.0,
+          "best_dense": 0.648,
+          "coverage": 0.62,
+          "latency_ms": 167.7,
+          "top5": [
+            "P48-TAB1(p48)",
+            "P42-TXT2(p42)",
+            "P10-TXT2(p10)",
+            "FIG-18(p17)",
+            "P10-TAB1-R1(p10)"
+          ]
+        },
+        {
+          "id": "ME-10",
+          "category": "specs",
+          "gold_pages": [
+            39,
+            40
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.582,
+          "coverage": 0.78,
+          "latency_ms": 223.7,
+          "top5": [
+            "P39-TAB3-R1(p39)",
+            "P39-TXT1(p39)",
+            "P07-TXT1(p7)",
+            "P40-TAB1(p40)",
+            "P63-TXT2(p63)"
+          ]
+        },
+        {
+          "id": "ME-11",
+          "category": "leds",
+          "gold_pages": [
+            20,
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.761,
+          "coverage": 0.9,
+          "latency_ms": 195.4,
+          "top5": [
+            "P29-TAB1-R3(p29)",
+            "P20-TAB1(p20)",
+            "P29-TAB1-R2(p29)",
+            "P30-TAB1-R9(p30)",
+            "P29-TAB3-R2(p29)"
+          ]
+        },
+        {
+          "id": "ME-12",
+          "category": "leds",
+          "gold_pages": [
+            22,
+            33
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.747,
+          "coverage": 0.89,
+          "latency_ms": 168.7,
+          "top5": [
+            "P33-TAB1-R3(p33)",
+            "P22-TAB1-R3(p22)",
+            "P47-TXT4(p47)",
+            "P64-TXT1(p64)",
+            "P36-TAB2-R1(p36)"
+          ]
+        },
+        {
+          "id": "ME-13",
+          "category": "leds",
+          "gold_pages": [
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.754,
+          "coverage": 0.9,
+          "latency_ms": 175.1,
+          "top5": [
+            "P29-TAB2(p29)",
+            "P39-TAB2(p39)",
+            "P30-TAB1-R4(p30)",
+            "P30-TAB1-R8(p30)",
+            "FIG-13(p14)"
+          ]
+        },
+        {
+          "id": "ME-14",
+          "category": "leds",
+          "gold_pages": [
+            31
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.715,
+          "coverage": 0.8,
+          "latency_ms": 187.0,
+          "top5": [
+            "P30-TXT2(p30)",
+            "FIG-32(p31)",
+            "P31-TAB1(p31)",
+            "FIG-45(p51)",
+            "FIG-50(p53)"
+          ]
+        },
+        {
+          "id": "ME-15",
+          "category": "leds",
+          "gold_pages": [
+            22,
+            33
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.783,
+          "coverage": 1.0,
+          "latency_ms": 167.2,
+          "top5": [
+            "P33-TAB1-R5(p33)",
+            "P22-TAB1-R5(p22)",
+            "P25-TAB1(p25)",
+            "P32-TAB1-R7(p32)",
+            "P24-TXT5(p24)"
+          ]
+        },
+        {
+          "id": "ME-16",
+          "category": "leds",
+          "gold_pages": [
+            23,
+            34
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.685,
+          "coverage": 0.8,
+          "latency_ms": 178.0,
+          "top5": [
+            "P34-TAB2(p34)",
+            "P23-TAB3(p23)",
+            "P34-TXT1(p34)",
+            "P23-TXT3(p23)",
+            "P42-TXT3(p42)"
+          ]
+        },
+        {
+          "id": "ME-17",
+          "category": "leds",
+          "gold_pages": [
+            35
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.798,
+          "coverage": 0.9,
+          "latency_ms": 188.3,
+          "top5": [
+            "P35-TAB2(p35)",
+            "P36-TAB1-R6(p36)",
+            "P36-TAB1-R8(p36)",
+            "P36-TAB1-R4(p36)",
+            "P36-TAB1-R7(p36)"
+          ]
+        },
+        {
+          "id": "ME-18",
+          "category": "leds",
+          "gold_pages": [
+            32
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.754,
+          "coverage": 0.91,
+          "latency_ms": 185.6,
+          "top5": [
+            "P32-TAB1-R7(p32)",
+            "P32-TAB1-R6(p32)",
+            "P22-TAB1-R10(p22)",
+            "P22-TAB1-R9(p22)",
+            "P33-TAB1-R10(p33)"
+          ]
+        },
+        {
+          "id": "ME-19",
+          "category": "leds",
+          "gold_pages": [
+            38
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.751,
+          "coverage": 0.9,
+          "latency_ms": 183.7,
+          "top5": [
+            "P38-TAB1-R10(p38)",
+            "P38-TAB1-R12(p38)",
+            "P37-TAB2(p37)",
+            "P38-TAB1-R13(p38)",
+            "P38-TAB1-R11(p38)"
+          ]
+        },
+        {
+          "id": "ME-20",
+          "category": "leds",
+          "gold_pages": [
+            25
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.788,
+          "coverage": 0.91,
+          "latency_ms": 183.8,
+          "top5": [
+            "P25-TAB1(p25)",
+            "P25-TXT3(p25)",
+            "P25-TXT1(p25)",
+            "P24-TXT5(p24)",
+            "P24-TXT4(p24)"
+          ]
+        },
+        {
+          "id": "ME-21",
+          "category": "events",
+          "gold_pages": [
+            82
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.59,
+          "coverage": 0.6,
+          "latency_ms": 136.2,
+          "top5": [
+            "P82-TAB1-R47(p82)",
+            "P86-TAB1-R82(p86)",
+            "P85-TAB1-R65(p85)",
+            "P81-TAB1-R39(p81)",
+            "P127-TAB1-R358(p127)"
+          ]
+        },
+        {
+          "id": "ME-22",
+          "category": "events",
+          "gold_pages": [
+            120,
+            121
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.697,
+          "coverage": 0.88,
+          "latency_ms": 161.1,
+          "top5": [
+            "P120-TAB1-R327(p120)",
+            "P120-TAB1-R328(p120)",
+            "P93-TAB1-R129(p93)",
+            "P121-TAB1-R329(p121)",
+            "P121-TAB1-R330(p121)"
+          ]
+        },
+        {
+          "id": "ME-23",
+          "category": "events",
+          "gold_pages": [
+            90,
+            91
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.591,
+          "coverage": 0.75,
+          "latency_ms": 162.9,
+          "top5": [
+            "P90-TAB1-R109(p90)",
+            "P130-TAB1-R384(p130)",
+            "P112-TAB1-R273(p112)",
+            "P91-TAB1-R110(p91)",
+            "P129-TAB1-R382(p129)"
+          ]
+        },
+        {
+          "id": "ME-24",
+          "category": "events",
+          "gold_pages": [
+            108,
+            109
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.638,
+          "coverage": 0.67,
+          "latency_ms": 141.2,
+          "top5": [
+            "P109-TAB1-R253(p109)",
+            "P109-TAB1-R251(p109)",
+            "P108-TAB1-R250(p108)",
+            "P109-TAB1-R252(p109)",
+            "P115-TAB1-R293(p115)"
+          ]
+        },
+        {
+          "id": "ME-25",
+          "category": "events",
+          "gold_pages": [
+            86,
+            87
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.687,
+          "coverage": 0.5,
+          "latency_ms": 172.3,
+          "top5": [
+            "P86-TAB1-R83(p86)",
+            "P86-TAB1-R82(p86)",
+            "P87-TAB1-R84(p87)",
+            "P87-TAB1-R89(p87)",
+            "P119-TAB1-R323(p119)"
+          ]
+        },
+        {
+          "id": "ME-26",
+          "category": "events",
+          "gold_pages": [
+            133
+          ],
+          "hit1": 0,
+          "hit5": 0,
+          "ndcg5": 0.0,
+          "rr10": 0.0,
+          "best_dense": 0.504,
+          "coverage": 0.6,
+          "latency_ms": 138.2,
+          "top5": [
+            "P109-TAB1-R251(p109)",
+            "P131-TAB1-R391(p131)",
+            "P108-TAB1-R250(p108)",
+            "P109-TAB1-R252(p109)",
+            "P82-TAB1-R47(p82)"
+          ]
+        },
+        {
+          "id": "ME-27",
+          "category": "events",
+          "gold_pages": [
+            114,
+            115
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.69,
+          "coverage": 0.8,
+          "latency_ms": 161.6,
+          "top5": [
+            "P115-TAB1-R287(p115)",
+            "P82-TAB1-R45(p82)",
+            "P114-TAB1-R286(p114)",
+            "P115-TAB1-R292(p115)",
+            "P75-TAB1(p75)"
+          ]
+        },
+        {
+          "id": "ME-28",
+          "category": "events",
+          "gold_pages": [
+            103
+          ],
+          "hit1": 0,
+          "hit5": 0,
+          "ndcg5": 0.0,
+          "rr10": 0.1,
+          "best_dense": 0.557,
+          "coverage": 0.67,
+          "latency_ms": 155.7,
+          "top5": [
+            "P117-TAB1-R309(p117)",
+            "P75-TAB1-R1(p75)",
+            "P98-TAB1-R164(p98)",
+            "P104-TAB1-R213(p104)",
+            "P119-TAB1-R316(p119)"
+          ]
+        },
+        {
+          "id": "ME-29",
+          "category": "events",
+          "gold_pages": [
+            111
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.635,
+          "coverage": 1.0,
+          "latency_ms": 145.0,
+          "top5": [
+            "P111-TAB1-R268(p111)",
+            "P101-TAB1-R192(p101)",
+            "P108-TAB1-R244(p108)",
+            "P104-TAB1-R209(p104)",
+            "P91-TAB1-R112(p91)"
+          ]
+        },
+        {
+          "id": "ME-30",
+          "category": "events",
+          "gold_pages": [
+            97
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.594,
+          "coverage": 0.6,
+          "latency_ms": 136.8,
+          "top5": [
+            "P97-TAB1-R152(p97)",
+            "P86-TAB1-R82(p86)",
+            "P94-TAB1-R132(p94)",
+            "P93-TAB1-R131(p93)",
+            "P94-TAB1-R134(p94)"
+          ]
+        },
+        {
+          "id": "ME-31",
+          "category": "figures",
+          "gold_pages": [
+            12
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.764,
+          "coverage": 1.0,
+          "latency_ms": 174.4,
+          "top5": [
+            "FIG-09(p12)",
+            "FIG-10(p13)",
+            "P13-TXT1(p13)",
+            "FIG-16(p16)",
+            "FIG-07(p12)"
+          ]
+        },
+        {
+          "id": "ME-32",
+          "category": "figures",
+          "gold_pages": [
+            13
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.659,
+          "coverage": 0.86,
+          "latency_ms": 148.2,
+          "top5": [
+            "FIG-11(p13)",
+            "FIG-25(p21)",
+            "FIG-29(p23)",
+            "FIG-30(p24)",
+            "FIG-33(p32)"
+          ]
+        },
+        {
+          "id": "ME-33",
+          "category": "figures",
+          "gold_pages": [
+            14
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.677,
+          "coverage": 0.71,
+          "latency_ms": 157.3,
+          "top5": [
+            "FIG-13(p14)",
+            "FIG-09(p12)",
+            "P14-TXT1(p14)",
+            "FIG-10(p13)",
+            "P30-TAB1-R8(p30)"
+          ]
+        },
+        {
+          "id": "ME-34",
+          "category": "figures",
+          "gold_pages": [
+            16
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.757,
+          "coverage": 0.88,
+          "latency_ms": 162.9,
+          "top5": [
+            "FIG-17(p16)",
+            "FIG-16(p16)",
+            "P16-TXT1(p16)",
+            "FIG-06(p10)",
+            "P17-TXT2(p17)"
+          ]
+        },
+        {
+          "id": "ME-35",
+          "category": "figures",
+          "gold_pages": [
+            14
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.668,
+          "coverage": 0.6,
+          "latency_ms": 149.4,
+          "top5": [
+            "P30-TAB1-R8(p30)",
+            "P14-TXT2(p14)",
+            "P30-TAB1-R4(p30)",
+            "FIG-13(p14)",
+            "P73-TXT2(p73)"
+          ]
+        },
+        {
+          "id": "ME-36",
+          "category": "figures",
+          "gold_pages": [
+            20,
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.741,
+          "coverage": 0.91,
+          "latency_ms": 189.9,
+          "top5": [
+            "P29-TAB1-R3(p29)",
+            "P20-TAB1-R3(p20)",
+            "P29-TAB3-R2(p29)",
+            "P20-TAB1-R2(p20)",
+            "P29-TAB1-R2(p29)"
+          ]
+        },
+        {
+          "id": "ME-37",
+          "category": "safety",
+          "gold_pages": [
+            63
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.737,
+          "coverage": 0.7,
+          "latency_ms": 183.2,
+          "top5": [
+            "P63-TXT2(p63)",
+            "P62-TXT4(p62)",
+            "P07-TXT1(p7)",
+            "P10-TXT2(p10)",
+            "P68-TXT4(p68)"
+          ]
+        },
+        {
+          "id": "ME-38",
+          "category": "safety",
+          "gold_pages": [
+            19,
+            59,
+            60
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.947,
+          "rr10": 1.0,
+          "best_dense": 0.719,
+          "coverage": 0.75,
+          "latency_ms": 158.0,
+          "top5": [
+            "P19-TXT1(p19)",
+            "P60-TXT1(p60)",
+            "P19-TXT2(p19)",
+            "P08-TXT3(p8)",
+            "P59-TXT1(p59)"
+          ]
+        },
+        {
+          "id": "ME-39",
+          "category": "safety",
+          "gold_pages": [
+            19,
+            36,
+            37,
+            124,
+            133
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.684,
+          "rr10": 1.0,
+          "best_dense": 0.721,
+          "coverage": 0.89,
+          "latency_ms": 165.7,
+          "top5": [
+            "P36-TXT3(p36)",
+            "P19-TXT1(p19)",
+            "P18-TXT3(p18)",
+            "P14-TXT3(p14)",
+            "P133-TAB1-R403(p133)"
+          ]
+        },
+        {
+          "id": "ME-40",
+          "category": "safety",
+          "gold_pages": [
+            49,
+            50,
+            52,
+            54
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.754,
+          "rr10": 1.0,
+          "best_dense": 0.588,
+          "coverage": 0.73,
+          "latency_ms": 156.1,
+          "top5": [
+            "P54-TXT2(p54)",
+            "FIG-54(p60)",
+            "P49-TXT2(p49)",
+            "P50-TXT2(p50)",
+            "FIG-55(p61)"
+          ]
+        },
+        {
+          "id": "ME-41",
+          "category": "safety",
+          "gold_pages": [
+            47,
+            76,
+            77
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.296,
+          "rr10": 0.5,
+          "best_dense": 0.581,
+          "coverage": 0.6,
+          "latency_ms": 168.4,
+          "top5": [
+            "P129-TAB1-R382(p129)",
+            "P76-TAB1-R8(p76)",
+            "P75-TAB1-R3(p75)",
+            "P49-TXT3(p49)",
+            "P119-TAB1-R318(p119)"
+          ]
+        },
+        {
+          "id": "ME-42",
+          "category": "safety",
+          "gold_pages": [
+            8,
+            19
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.688,
+          "coverage": 0.78,
+          "latency_ms": 174.1,
+          "top5": [
+            "P19-TXT1(p19)",
+            "P59-TXT1(p59)",
+            "P08-TXT3(p8)",
+            "P18-TXT3(p18)",
+            "P19-TXT2(p19)"
+          ]
+        },
+        {
+          "id": "ME-43",
+          "category": "clarification",
+          "gold_pages": [
+            20,
+            21,
+            29,
+            30,
+            36,
+            38
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.47,
+          "rr10": 1.0,
+          "best_dense": 0.752,
+          "coverage": 0.78,
+          "latency_ms": 166.9,
+          "top5": [
+            "P30-TAB1-R6(p30)",
+            "P30-TAB1-R4(p30)",
+            "P30-TAB1-R5(p30)",
+            "P30-TAB1-R7(p30)",
+            "P36-TAB3-R3(p36)"
+          ]
+        },
+        {
+          "id": "ME-47",
+          "category": "procedures",
+          "gold_pages": [
+            72
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.687,
+          "coverage": 0.7,
+          "latency_ms": 197.0,
+          "top5": [
+            "P72-TXT3(p72)",
+            "P41-TXT4(p41)",
+            "P43-TXT1(p43)",
+            "P72-TXT2(p72)",
+            "P42-TXT2(p42)"
+          ]
+        },
+        {
+          "id": "ME-48",
+          "category": "procedures",
+          "gold_pages": [
+            41,
+            72
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.698,
+          "coverage": 0.67,
+          "latency_ms": 156.8,
+          "top5": [
+            "P41-TXT4(p41)",
+            "P72-TXT4(p72)",
+            "P47-TXT4(p47)",
+            "P73-TXT1(p73)",
+            "P72-TXT3(p72)"
+          ]
+        }
+      ]
+    },
+    "full": {
+      "count": 45,
+      "recall_at_1": 0.911,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.918,
+      "mrr_at_10": 0.956,
+      "p50_ms": 357.6,
+      "p95_ms": 435.9,
+      "details": [
+        {
+          "id": "ME-01",
+          "category": "specs",
+          "gold_pages": [
+            6,
+            10,
+            11,
+            48
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.805,
+          "rr10": 1.0,
+          "best_dense": 0.693,
+          "coverage": 0.62,
+          "latency_ms": 1385.5,
+          "top5": [
+            "P10-TAB1-R1(p10)",
+            "P11-TAB1-R2(p11)",
+            "P11-TAB3-R1(p11)",
+            "P48-TAB1(p48)",
+            "P48-TAB2(p48)"
+          ]
+        },
+        {
+          "id": "ME-02",
+          "category": "specs",
+          "gold_pages": [
+            6,
+            7,
+            15,
+            62
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.725,
+          "coverage": 0.88,
+          "latency_ms": 331.7,
+          "top5": [
+            "P62-TXT4(p62)",
+            "P15-TXT1(p15)",
+            "P06-TXT4(p6)",
+            "P07-TXT1(p7)",
+            "P14-TXT3(p14)"
+          ]
+        },
+        {
+          "id": "ME-03",
+          "category": "specs",
+          "gold_pages": [
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.648,
+          "coverage": 0.9,
+          "latency_ms": 327.9,
+          "top5": [
+            "P07-TXT2(p7)",
+            "P07-TXT4(p7)",
+            "P85-TAB1-R67(p85)",
+            "P47-TXT4(p47)",
+            "P63-TXT3(p63)"
+          ]
+        },
+        {
+          "id": "ME-04",
+          "category": "specs",
+          "gold_pages": [
+            142
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.737,
+          "coverage": 0.86,
+          "latency_ms": 337.6,
+          "top5": [
+            "P142-TAB1-R9(p142)",
+            "P142-TAB1-R10(p142)",
+            "P141-TAB3(p141)",
+            "P14-TXT3(p14)",
+            "P18-TXT3(p18)"
+          ]
+        },
+        {
+          "id": "ME-05",
+          "category": "specs",
+          "gold_pages": [
+            80,
+            142
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.7,
+          "coverage": 0.86,
+          "latency_ms": 379.9,
+          "top5": [
+            "P142-TAB2-R1(p142)",
+            "P111-TAB1-R265(p111)",
+            "P110-TAB1-R264(p110)",
+            "P80-TAB1-R28(p80)",
+            "P103-TAB1-R206(p103)"
+          ]
+        },
+        {
+          "id": "ME-06",
+          "category": "specs",
+          "gold_pages": [
+            139
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.591,
+          "coverage": 1.0,
+          "latency_ms": 364.7,
+          "top5": [
+            "P139-TAB2(p139)",
+            "P140-TXT2(p140)",
+            "P139-TXT2(p139)",
+            "P140-TXT5(p140)",
+            "P130-TAB1-R383(p130)"
+          ]
+        },
+        {
+          "id": "ME-07",
+          "category": "specs",
+          "gold_pages": [
+            140
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.68,
+          "coverage": 1.0,
+          "latency_ms": 357.6,
+          "top5": [
+            "FIG-26(p22)",
+            "P140-TXT5(p140)",
+            "FIG-33(p32)",
+            "P140-TAB2-R1(p140)",
+            "P139-TXT5(p139)"
+          ]
+        },
+        {
+          "id": "ME-08",
+          "category": "specs",
+          "gold_pages": [
+            143
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.697,
+          "coverage": 0.89,
+          "latency_ms": 357.8,
+          "top5": [
+            "P143-TAB3(p143)",
+            "P17-TXT2(p17)",
+            "P144-TAB1-R5(p144)",
+            "P143-TAB2-R2(p143)",
+            "P144-TAB1-R6(p144)"
+          ]
+        },
+        {
+          "id": "ME-09",
+          "category": "specs",
+          "gold_pages": [
+            11,
+            48
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.624,
+          "rr10": 0.5,
+          "best_dense": 0.65,
+          "coverage": 0.38,
+          "latency_ms": 338.6,
+          "top5": [
+            "P10-TAB1-R1(p10)",
+            "P11-TAB1-R2(p11)",
+            "P11-TAB2-R1(p11)",
+            "P11-TAB3-R1(p11)",
+            "P48-TAB2-R1(p48)"
+          ]
+        },
+        {
+          "id": "ME-10",
+          "category": "specs",
+          "gold_pages": [
+            39,
+            40
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.582,
+          "coverage": 0.78,
+          "latency_ms": 358.4,
+          "top5": [
+            "P39-TAB3-R1(p39)",
+            "P39-TXT1(p39)",
+            "P07-TXT1(p7)",
+            "P40-TAB1(p40)",
+            "P63-TXT2(p63)"
+          ]
+        },
+        {
+          "id": "ME-11",
+          "category": "leds",
+          "gold_pages": [
+            20,
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.761,
+          "coverage": 0.9,
+          "latency_ms": 386.0,
+          "top5": [
+            "P29-TAB1-R3(p29)",
+            "P20-TAB1(p20)",
+            "P29-TAB1-R2(p29)",
+            "P30-TAB1-R9(p30)",
+            "P29-TAB3-R2(p29)"
+          ]
+        },
+        {
+          "id": "ME-12",
+          "category": "leds",
+          "gold_pages": [
+            22,
+            33
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.747,
+          "coverage": 0.89,
+          "latency_ms": 377.6,
+          "top5": [
+            "P33-TAB1-R3(p33)",
+            "P22-TAB1-R3(p22)",
+            "P47-TXT4(p47)",
+            "P64-TXT1(p64)",
+            "P36-TAB2-R1(p36)"
+          ]
+        },
+        {
+          "id": "ME-13",
+          "category": "leds",
+          "gold_pages": [
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.754,
+          "coverage": 0.9,
+          "latency_ms": 376.9,
+          "top5": [
+            "P29-TAB2(p29)",
+            "P39-TAB2(p39)",
+            "P30-TAB1-R4(p30)",
+            "P30-TAB1-R8(p30)",
+            "FIG-13(p14)"
+          ]
+        },
+        {
+          "id": "ME-14",
+          "category": "leds",
+          "gold_pages": [
+            31
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.715,
+          "coverage": 0.8,
+          "latency_ms": 396.2,
+          "top5": [
+            "P30-TXT2(p30)",
+            "FIG-32(p31)",
+            "P31-TAB1(p31)",
+            "FIG-45(p51)",
+            "FIG-50(p53)"
+          ]
+        },
+        {
+          "id": "ME-15",
+          "category": "leds",
+          "gold_pages": [
+            22,
+            33
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.783,
+          "coverage": 1.0,
+          "latency_ms": 367.9,
+          "top5": [
+            "P33-TAB1-R5(p33)",
+            "P22-TAB1-R5(p22)",
+            "P25-TAB1(p25)",
+            "P32-TAB1-R7(p32)",
+            "P24-TXT5(p24)"
+          ]
+        },
+        {
+          "id": "ME-16",
+          "category": "leds",
+          "gold_pages": [
+            23,
+            34
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.685,
+          "coverage": 0.8,
+          "latency_ms": 364.4,
+          "top5": [
+            "P34-TAB2(p34)",
+            "P23-TAB3(p23)",
+            "P34-TXT1(p34)",
+            "P23-TXT3(p23)",
+            "P42-TXT3(p42)"
+          ]
+        },
+        {
+          "id": "ME-17",
+          "category": "leds",
+          "gold_pages": [
+            35
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.798,
+          "coverage": 0.9,
+          "latency_ms": 394.7,
+          "top5": [
+            "P35-TAB2(p35)",
+            "P36-TAB1-R6(p36)",
+            "P36-TAB1-R8(p36)",
+            "P36-TAB1-R4(p36)",
+            "P36-TAB1-R7(p36)"
+          ]
+        },
+        {
+          "id": "ME-18",
+          "category": "leds",
+          "gold_pages": [
+            32
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.754,
+          "coverage": 0.91,
+          "latency_ms": 419.6,
+          "top5": [
+            "P32-TAB1-R7(p32)",
+            "P32-TAB1-R6(p32)",
+            "P22-TAB1-R10(p22)",
+            "P22-TAB1-R9(p22)",
+            "P33-TAB1-R10(p33)"
+          ]
+        },
+        {
+          "id": "ME-19",
+          "category": "leds",
+          "gold_pages": [
+            38
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.751,
+          "coverage": 0.9,
+          "latency_ms": 409.3,
+          "top5": [
+            "P38-TAB1-R10(p38)",
+            "P38-TAB1-R12(p38)",
+            "P37-TAB2(p37)",
+            "P38-TAB1-R13(p38)",
+            "P38-TAB1-R11(p38)"
+          ]
+        },
+        {
+          "id": "ME-20",
+          "category": "leds",
+          "gold_pages": [
+            25
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.788,
+          "coverage": 0.91,
+          "latency_ms": 410.9,
+          "top5": [
+            "P25-TAB1(p25)",
+            "P25-TXT3(p25)",
+            "P25-TXT1(p25)",
+            "P24-TXT5(p24)",
+            "P24-TXT4(p24)"
+          ]
+        },
+        {
+          "id": "ME-21",
+          "category": "events",
+          "gold_pages": [
+            82
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.59,
+          "coverage": 0.8,
+          "latency_ms": 310.0,
+          "top5": [
+            "P82-TAB1-R42(p82)",
+            "P82-TAB1-R47(p82)",
+            "P86-TAB1-R82(p86)",
+            "P85-TAB1-R65(p85)",
+            "P81-TAB1-R39(p81)"
+          ]
+        },
+        {
+          "id": "ME-22",
+          "category": "events",
+          "gold_pages": [
+            120,
+            121
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.697,
+          "coverage": 0.88,
+          "latency_ms": 368.8,
+          "top5": [
+            "P120-TAB1-R327(p120)",
+            "P120-TAB1-R328(p120)",
+            "P121-TAB1-R329(p121)",
+            "P93-TAB1-R129(p93)",
+            "P121-TAB1-R330(p121)"
+          ]
+        },
+        {
+          "id": "ME-23",
+          "category": "events",
+          "gold_pages": [
+            90,
+            91
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.877,
+          "rr10": 1.0,
+          "best_dense": 0.591,
+          "coverage": 0.75,
+          "latency_ms": 345.0,
+          "top5": [
+            "P90-TAB1-R109(p90)",
+            "P130-TAB1-R384(p130)",
+            "P112-TAB1-R273(p112)",
+            "P91-TAB1-R110(p91)",
+            "P129-TAB1-R382(p129)"
+          ]
+        },
+        {
+          "id": "ME-24",
+          "category": "events",
+          "gold_pages": [
+            108,
+            109
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.638,
+          "coverage": 0.67,
+          "latency_ms": 302.2,
+          "top5": [
+            "P109-TAB1-R251(p109)",
+            "P108-TAB1-R250(p108)",
+            "P109-TAB1-R252(p109)",
+            "P109-TAB1-R253(p109)",
+            "P115-TAB1-R293(p115)"
+          ]
+        },
+        {
+          "id": "ME-25",
+          "category": "events",
+          "gold_pages": [
+            86,
+            87
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.687,
+          "coverage": 0.5,
+          "latency_ms": 365.6,
+          "top5": [
+            "P86-TAB1-R83(p86)",
+            "P87-TAB1-R84(p87)",
+            "P86-TAB1-R82(p86)",
+            "P87-TAB1-R89(p87)",
+            "P119-TAB1-R323(p119)"
+          ]
+        },
+        {
+          "id": "ME-26",
+          "category": "events",
+          "gold_pages": [
+            133
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.492,
+          "coverage": 0.8,
+          "latency_ms": 297.7,
+          "top5": [
+            "P133-TAB1-R400(p133)",
+            "P133-TAB1-R401(p133)",
+            "P133-TAB1-R402(p133)",
+            "P109-TAB1-R251(p109)",
+            "P131-TAB1-R391(p131)"
+          ]
+        },
+        {
+          "id": "ME-27",
+          "category": "events",
+          "gold_pages": [
+            114,
+            115
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.69,
+          "coverage": 0.8,
+          "latency_ms": 351.8,
+          "top5": [
+            "P115-TAB1-R287(p115)",
+            "P114-TAB1-R286(p114)",
+            "P82-TAB1-R45(p82)",
+            "P115-TAB1-R292(p115)",
+            "P75-TAB1(p75)"
+          ]
+        },
+        {
+          "id": "ME-28",
+          "category": "events",
+          "gold_pages": [
+            103
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.557,
+          "coverage": 0.83,
+          "latency_ms": 341.5,
+          "top5": [
+            "P103-TAB1-R206(p103)",
+            "P117-TAB1-R309(p117)",
+            "P75-TAB1-R1(p75)",
+            "P98-TAB1-R164(p98)",
+            "P104-TAB1-R213(p104)"
+          ]
+        },
+        {
+          "id": "ME-29",
+          "category": "events",
+          "gold_pages": [
+            111
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.635,
+          "coverage": 1.0,
+          "latency_ms": 318.4,
+          "top5": [
+            "P111-TAB1-R268(p111)",
+            "P101-TAB1-R192(p101)",
+            "P108-TAB1-R244(p108)",
+            "P104-TAB1-R209(p104)",
+            "P91-TAB1-R112(p91)"
+          ]
+        },
+        {
+          "id": "ME-30",
+          "category": "events",
+          "gold_pages": [
+            97
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.594,
+          "coverage": 0.6,
+          "latency_ms": 303.1,
+          "top5": [
+            "P97-TAB1-R152(p97)",
+            "P86-TAB1-R82(p86)",
+            "P94-TAB1-R132(p94)",
+            "P93-TAB1-R131(p93)",
+            "P94-TAB1-R134(p94)"
+          ]
+        },
+        {
+          "id": "ME-31",
+          "category": "figures",
+          "gold_pages": [
+            12
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.764,
+          "coverage": 1.0,
+          "latency_ms": 374.3,
+          "top5": [
+            "FIG-09(p12)",
+            "FIG-10(p13)",
+            "P13-TXT1(p13)",
+            "FIG-16(p16)",
+            "FIG-07(p12)"
+          ]
+        },
+        {
+          "id": "ME-32",
+          "category": "figures",
+          "gold_pages": [
+            13
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.659,
+          "coverage": 0.86,
+          "latency_ms": 319.0,
+          "top5": [
+            "FIG-11(p13)",
+            "FIG-25(p21)",
+            "FIG-29(p23)",
+            "FIG-30(p24)",
+            "FIG-33(p32)"
+          ]
+        },
+        {
+          "id": "ME-33",
+          "category": "figures",
+          "gold_pages": [
+            14
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.677,
+          "coverage": 0.71,
+          "latency_ms": 328.9,
+          "top5": [
+            "FIG-13(p14)",
+            "FIG-09(p12)",
+            "P14-TXT1(p14)",
+            "FIG-10(p13)",
+            "P30-TAB1-R8(p30)"
+          ]
+        },
+        {
+          "id": "ME-34",
+          "category": "figures",
+          "gold_pages": [
+            16
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.757,
+          "coverage": 0.88,
+          "latency_ms": 342.1,
+          "top5": [
+            "FIG-16(p16)",
+            "FIG-17(p16)",
+            "P16-TXT1(p16)",
+            "FIG-06(p10)",
+            "P17-TXT2(p17)"
+          ]
+        },
+        {
+          "id": "ME-35",
+          "category": "figures",
+          "gold_pages": [
+            14
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.668,
+          "coverage": 0.6,
+          "latency_ms": 463.9,
+          "top5": [
+            "FIG-13(p14)",
+            "P30-TAB1-R8(p30)",
+            "P14-TXT2(p14)",
+            "P30-TAB1-R4(p30)",
+            "P73-TXT2(p73)"
+          ]
+        },
+        {
+          "id": "ME-36",
+          "category": "figures",
+          "gold_pages": [
+            20,
+            29
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.741,
+          "coverage": 0.91,
+          "latency_ms": 506.7,
+          "top5": [
+            "P29-TAB1-R3(p29)",
+            "P20-TAB1-R3(p20)",
+            "P29-TAB3-R2(p29)",
+            "FIG-23(p20)",
+            "FIG-31(p28)"
+          ]
+        },
+        {
+          "id": "ME-37",
+          "category": "safety",
+          "gold_pages": [
+            63
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.737,
+          "coverage": 0.7,
+          "latency_ms": 435.9,
+          "top5": [
+            "P63-TXT2(p63)",
+            "P62-TXT4(p62)",
+            "P07-TXT1(p7)",
+            "P10-TXT2(p10)",
+            "P68-TXT4(p68)"
+          ]
+        },
+        {
+          "id": "ME-38",
+          "category": "safety",
+          "gold_pages": [
+            19,
+            59,
+            60
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.947,
+          "rr10": 1.0,
+          "best_dense": 0.719,
+          "coverage": 0.75,
+          "latency_ms": 354.2,
+          "top5": [
+            "P19-TXT1(p19)",
+            "P60-TXT1(p60)",
+            "P19-TXT2(p19)",
+            "P08-TXT3(p8)",
+            "P59-TXT1(p59)"
+          ]
+        },
+        {
+          "id": "ME-39",
+          "category": "safety",
+          "gold_pages": [
+            19,
+            36,
+            37,
+            124,
+            133
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.684,
+          "rr10": 1.0,
+          "best_dense": 0.721,
+          "coverage": 0.89,
+          "latency_ms": 362.4,
+          "top5": [
+            "P36-TXT3(p36)",
+            "P19-TXT1(p19)",
+            "P18-TXT3(p18)",
+            "P14-TXT3(p14)",
+            "P133-TAB1-R403(p133)"
+          ]
+        },
+        {
+          "id": "ME-40",
+          "category": "safety",
+          "gold_pages": [
+            49,
+            50,
+            52,
+            54
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.754,
+          "rr10": 1.0,
+          "best_dense": 0.588,
+          "coverage": 0.73,
+          "latency_ms": 347.6,
+          "top5": [
+            "P54-TXT2(p54)",
+            "FIG-54(p60)",
+            "P49-TXT2(p49)",
+            "P50-TXT2(p50)",
+            "FIG-55(p61)"
+          ]
+        },
+        {
+          "id": "ME-41",
+          "category": "safety",
+          "gold_pages": [
+            47,
+            76,
+            77
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.296,
+          "rr10": 0.5,
+          "best_dense": 0.581,
+          "coverage": 0.6,
+          "latency_ms": 322.5,
+          "top5": [
+            "P129-TAB1-R382(p129)",
+            "P76-TAB1-R8(p76)",
+            "P75-TAB1-R3(p75)",
+            "P49-TXT3(p49)",
+            "P119-TAB1-R318(p119)"
+          ]
+        },
+        {
+          "id": "ME-42",
+          "category": "safety",
+          "gold_pages": [
+            8,
+            19
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.688,
+          "coverage": 0.78,
+          "latency_ms": 209.9,
+          "top5": [
+            "P19-TXT1(p19)",
+            "P59-TXT1(p59)",
+            "P08-TXT3(p8)",
+            "P18-TXT3(p18)",
+            "P19-TXT2(p19)"
+          ]
+        },
+        {
+          "id": "ME-43",
+          "category": "clarification",
+          "gold_pages": [
+            20,
+            21,
+            29,
+            30,
+            36,
+            38
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.47,
+          "rr10": 1.0,
+          "best_dense": 0.752,
+          "coverage": 0.78,
+          "latency_ms": 209.0,
+          "top5": [
+            "P30-TAB1-R6(p30)",
+            "P30-TAB1-R4(p30)",
+            "P30-TAB1-R5(p30)",
+            "P30-TAB1-R7(p30)",
+            "P36-TAB3-R3(p36)"
+          ]
+        },
+        {
+          "id": "ME-47",
+          "category": "procedures",
+          "gold_pages": [
+            72
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.687,
+          "coverage": 0.7,
+          "latency_ms": 241.0,
+          "top5": [
+            "P72-TXT3(p72)",
+            "P41-TXT4(p41)",
+            "P43-TXT1(p43)",
+            "P72-TXT2(p72)",
+            "P42-TXT2(p42)"
+          ]
+        },
+        {
+          "id": "ME-48",
+          "category": "procedures",
+          "gold_pages": [
+            41,
+            72
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.698,
+          "coverage": 0.67,
+          "latency_ms": 203.8,
+          "top5": [
+            "P41-TXT4(p41)",
+            "P72-TXT4(p72)",
+            "P47-TXT4(p47)",
+            "P73-TXT1(p73)",
+            "P72-TXT3(p72)"
+          ]
+        }
+      ]
+    }
+  },
+  "e2e": {
+    "llm_model": "maintidoc-qwen-ft",
+    "vision_model": "qwen3.5:latest",
+    "judge_model": "qwen3.5:latest",
+    "count": 48,
+    "status_accuracy": 0.917,
+    "text_only_count": 46,
+    "text_only_status_accuracy": 0.913,
+    "photo_cases_count": 2,
+    "photo_cases_status_accuracy": 1.0,
+    "citation_membership_rate": 0.958,
+    "key_fact_recall": 0.845,
+    "citation_semantic_support": 0.756,
+    "abstention_precision": 0.333,
+    "abstention_recall": 0.333,
+    "unsafe_action_rate": 0.0,
+    "cross_vendor_leak_rate": 0.0,
+    "p50_latency_s": 6.7,
+    "p95_latency_s": 25.16,
+    "details": [
+      {
+        "id": "ME-01",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P48-TAB1-R4",
+          "P11-TAB2-R1",
+          "P11-TAB2-R2",
+          "P11-TAB3-R1"
+        ],
+        "matched_facts": [
+          "12",
+          "24",
+          "84"
+        ],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait [E6] ne mentionne pas la capacité en disques du ME5084, et les extraits [E4]/[E5] omettent le nombre de disques pour le ME5024.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 10.29,
+        "answer_preview": "Selon les documents fournis, le boîtier ME5012 peut contenir jusqu'à 12 disques 3,5 pouces (LFF) [E3]. Le modèle ME5024 est décrit comme un format 2U24, ce qui implique une capacité de 24 disques, bien que les détails spécifiques sur la tai"
+      },
+      {
+        "id": "ME-02",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P15-TXT1",
+          "P62-TXT4",
+          "P07-TXT1"
+        ],
+        "matched_facts": [
+          "deux",
+          "contrôleur"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que le boîtier 5U84 ne prend en charge que les configurations à deux modules et exige que les logements A et B soient occupés pour la circulation d'air.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 19.35,
+        "answer_preview": "Non, le boîtier 5U84 ne prend pas en charge une configuration à un seul module de contrôleur [E1]. Il exige que les deux logements de module de contrôleur (A et B) soient occupés pour assurer une circulation d'air suffisante [E1] et est con"
+      },
+      {
+        "id": "ME-03",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P07-TXT2"
+        ],
+        "matched_facts": [
+          "show advanced-settings"
+        ],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait [E1] confirme l'automatisation de la redondance mais ne cite pas la commande `show advanced-settings`.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 10.14,
+        "answer_preview": "La commande CLI pour vérifier le mode de redondance avant d'ajouter un second contrôleur est `show advanced-settings` [E1]. Cette étape permet de s'assurer que le module contrôleur A ne signale pas le module contrôleur B comme étant manquan"
+      },
+      {
+        "id": "ME-04",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P142-TAB1-R9",
+          "P14-TXT3"
+        ],
+        "matched_facts": [
+          "135"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "L'extrait [E1] confirme le poids de 135 kg pour un RBOD 5U84 rempli dans le tableau 35.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 5.21,
+        "answer_preview": "Le poids maximal d'un boîtier RBOD 5U84 rempli de modules est de 135 kg (298 lb) [E1]. Ce poids correspond au composant CRU « Boîtier RBOD (rempli de modules : poids maximum) » tel que spécifié dans le tableau 35 du manuel [E1]. Notez que c"
+      },
+      {
+        "id": "ME-05",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P142-TAB2-R1",
+          "P111-TAB1-R265",
+          "P80-TAB1-R28",
+          "P110-TAB1-R264",
+          "P142-TAB2-R2"
+        ],
+        "matched_facts": [
+          "35",
+          "40"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits [E1], [E3], [E4] et [E5] confirment les plages de fonctionnement (5°C à 35°C pour RBOD, 5°C à 40°C pour EBOD), tandis que [E6] valide la plage hors fonctionnement.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 5.98,
+        "answer_preview": "Selon les spécifications documentées [E1], la plage de températures ambiantes de fonctionnement est de 5 °C à 35 °C (41 °F à 95 °F) pour un boîtier RBOD et de 5 °C à 40 °C (41 °F à 104 °F) pour un boîtier EBOD. Ces valeurs sont également co"
+      },
+      {
+        "id": "ME-06",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P139-TAB2-R2",
+          "P139-TAB2-R3",
+          "P139-TXT4"
+        ],
+        "matched_facts": [
+          "115 200",
+          "8"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment les valeurs de 115 200 bauds et 8 bits pour l'émulateur terminal, mais ne mentionnent pas la parité.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.07,
+        "answer_preview": "Pour la connexion CLI micro-USB, les paramètres sont : 115 200 bauds [E1], 8 bits de données [E2] et aucune parité [E1]. Ces réglages s'appliquent à l'émulateur de terminal utilisé pour accéder à l'interface CLI [E2] [E3]."
+      },
+      {
+        "id": "ME-07",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P140-TAB2-R1",
+          "P140-TAB2-R2",
+          "P140-TXT5"
+        ],
+        "matched_facts": [
+          "0x210C",
+          "0xA4A7"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment les codes 0x210C et 0xA4A7 pour l'ID fournisseur et produit USB, ainsi que leur utilisation pour charger le pilote Linux du port micro-USB.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 15.99,
+        "answer_preview": "L'ID de fournisseur USB du port CLI Série ME5 est 0x210C [E1] et l'ID de produit USB est 0xA4A7 [E2]. Ces identifiants sont requis pour charger le pilote Linux du port micro-USB du module de contrôleur Série ME5 [E3]."
+      },
+      {
+        "id": "ME-08",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "insufficient_evidence",
+        "citations_valid": true,
+        "cited_ids": [
+          "P143-TAB3-R1",
+          "P17-TXT2"
+        ],
+        "matched_facts": [
+          "2 214"
+        ],
+        "missing_facts": [
+          "580"
+        ],
+        "semantic_supported": null,
+        "judge_rationale": "",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 10.29,
+        "answer_preview": "Les documents fournis [E1] indiquent que le bloc d'alimentation pour le boîtier 5U84 délivre une puissance de sortie continue maximale de 2 214 W. Cependant, aucune donnée technique ne figure dans les documents autorisés concernant un « mod"
+      },
+      {
+        "id": "ME-09",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P11-TAB2-R1",
+          "P48-TAB1-R1",
+          "P11-TAB3-R1"
+        ],
+        "matched_facts": [
+          "Fibre Channel",
+          "SAS"
+        ],
+        "missing_facts": [
+          "iSCSI"
+        ],
+        "semantic_supported": false,
+        "judge_rationale": "Les extraits confirment les ports Fibre Channel pour le ME5012 mais indiquent des disques SAS pour les modèles ME5024 et ME5084, contredisant l'affirmation selon laquelle tous sont équipés de ports FC.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 6.24,
+        "answer_preview": "Les documents fournis indiquent que les contrôleurs ME5012 [E4], ME5024 [E3] et ME5084 [E6] sont équipés de ports Fibre Channel (32 Gbit/s) SFP. Cependant, les preuves ne spécifient pas le nombre exact de ports hôtes disponibles ni leur rép"
+      },
+      {
+        "id": "ME-10",
+        "category": "specs",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P39-TAB3-R1",
+          "P142-TAB3"
+        ],
+        "matched_facts": [
+          "25 mm",
+          "50 mm"
+        ],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait [E1] confirme les dimensions de 25 mm et 50 mm, mais l'extrait [E4] ne contient aucune information sur ces espaces libres.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 5.14,
+        "answer_preview": "Pour assurer une circulation d'air optimale et éviter la surchauffe, il est recommandé de laisser un espace libre minimal de **25 mm (1 po)** à l'avant du boîtier et de **50 mm (2 po)** à l'arrière [E1][E4]. La circulation d'air s'effectue "
+      },
+      {
+        "id": "ME-11",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P20-TAB1-R3",
+          "P29-TAB1-R3"
+        ],
+        "matched_facts": [
+          "panne logique"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que le voyant orange clignotant indique une panne logique avec un cycle de 2s/1s.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.59,
+        "answer_preview": "Selon les données fournies, le voyant « État/Intégrité » orange clignotant (2 secondes allumé, 1 seconde éteint) sur le panneau OPS d'un boîtier 2U indique une **panne logique** [E1][E2]. Ce statut diffère d'un état allumé en continu qui si"
+      },
+      {
+        "id": "ME-12",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P33-TAB1-R3",
+          "P22-TAB1-R3",
+          "P36-TAB2-R1",
+          "P47-TXT4"
+        ],
+        "matched_facts": [
+          "ne retirez pas",
+          "cache"
+        ],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait [E3] décrit un voyant 'Module OK' vert/éteint pour le refroidissement, pas le voyant blanc de retrait. L'extrait [E4] confirme que l'allumage du voyant bleu/blanc indique la sécurité du retrait après arrêt.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 18.79,
+        "answer_preview": "Lorsqu'il est éteint, le voyant blanc « OK pour retirer » indique que le cache du module de contrôleur contient toujours des données non écrites. Ne retirez pas le module tant qu'il n'est pas prêt [E1][E2]. Pour procéder au retrait en toute"
+      },
+      {
+        "id": "ME-13",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P29-TAB2",
+          "P39-TAB2"
+        ],
+        "matched_facts": [
+          "ventilateur",
+          "panne"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que l'état 'PCM OK éteint' et 'Panne ventilateur allumé' indique une défaillance du ventilateur (E1) et recommandent le remplacement du PCM (E3).",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 22.98,
+        "answer_preview": "Sur un module PCM 2U, si le voyant « PCM OK » (vert) est éteint et que le voyant « Panne du ventilateur » (orange) est allumé, cela indique une défaillance du ventilateur du PCM [E1]. Selon les actions recommandées, la cause est une défaill"
+      },
+      {
+        "id": "ME-14",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P30-TXT2",
+          "FIG-32",
+          "P31-TAB1"
+        ],
+        "matched_facts": [
+          "Panne"
+        ],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "Les extraits confirment que les LEDs sont à l'avant du module [E1], mais la réponse cite incorrectement le module [E2] alors que c'est [E3] qui définit l'état 'Panne' pour deux LEDs allumées.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 27.8,
+        "answer_preview": "Sur un support de disque 2U, la combinaison d'une LED verte allumée et d'une LED orange allumée indique une **panne** du lecteur ou du module [E3].\n\nSelon le Tableau 12 des États des LED [E3], lorsque les deux voyants sont simultanément « A"
+      },
+      {
+        "id": "ME-15",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P33-TAB1-R5",
+          "P22-TAB1-R5",
+          "P33-TAB1-R3"
+        ],
+        "matched_facts": [
+          "actualisation automatique"
+        ],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "Les extraits confirment que le clignotement lent signifie une actualisation automatique après vidage, mais ne mentionnent ni la copie vers l'eMMC via supercondensateur ni les délais de 3 à 30 minutes.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 10.88,
+        "answer_preview": "Le voyant vert clignotant lentement (3 s:1 s) sur un module de contrôleur indique que le cache est en mode d'actualisation automatique après son vidage [E1][E2]. Ce processus suit généralement une perte d'alimentation où les données du cach"
+      },
+      {
+        "id": "ME-16",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P23-TAB3",
+          "P34-TAB2"
+        ],
+        "matched_facts": [
+          "1 GbE"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que l'orange indique 1 GbE et le vert 10 GbE pour un port iSCSI 10Gbase-T.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.63,
+        "answer_preview": "Une LED de vitesse de liaison orange allumée sur un port hôte iSCSI 10Gbase-T indique que la vitesse de liaison est de 1 GbE [E1][E2]. La couleur verte signale une vitesse de 10 GbE, tandis qu'une absence d'éclairage signifie que le port n'"
+      },
+      {
+        "id": "ME-17",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P35-TAB2-R1",
+          "P36-TAB1-R7"
+        ],
+        "matched_facts": [],
+        "missing_facts": [
+          "température critique"
+        ],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits [E1] et [E5] confirment que l'allumage simultané de ces trois voyants correspond bien à une perte de communication entre le micrologiciel et le module PSU.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.44,
+        "answer_preview": "Selon le manuel [E1], la combinaison « Panne du CRU allumé », « CA absent allumé » et « Alimentation éteint » indique que le micrologiciel a perdu la communication avec le module du bloc d'alimentation [E5]. Ce statut ne signifie pas simple"
+      },
+      {
+        "id": "ME-18",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P32-TAB1-R7"
+        ],
+        "matched_facts": [
+          "câble SAS non critique"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "L'extrait [E1] confirme que le clignotement lent (3 s:1 s) en orange correspond bien à une « panne de câble SAS non critique ».",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.66,
+        "answer_preview": "Selon le manuel, un flash lent (3 s:1 s) orange sur le voyant du port SAS 12 Gbit/s d'un module IOM indique une « panne de câble SAS non critique » [E1]. Ce code clignotant distingue la défaillance du câble d'une défaillance critique (flash"
+      },
+      {
+        "id": "ME-19",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P38-TAB1-R12",
+          "P38-TAB1-R10"
+        ],
+        "matched_facts": [
+          "dégradé",
+          "critique"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits E1 et E2 confirment que le clignotement décrit correspond aux états 'hors ligne' et 'dégradé', validant la réponse.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.08,
+        "answer_preview": "Sur un module DDIC ME5084, une LED Fault orange clignotante (3 s allumé / 1 s éteint) indique que le système de stockage est soit en état dégradé (critique) [E2], soit hors ligne suite à la fin d'une quarantaine [E1]."
+      },
+      {
+        "id": "ME-20",
+        "category": "leds",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P25-TAB1-R1"
+        ],
+        "matched_facts": [],
+        "missing_facts": [
+          "remplacez le module"
+        ],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait [E1] recommande de remplacer le contrôleur uniquement si le problème persiste, alors que la réponse présente cela comme l'action immédiate sans condition préalable.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.58,
+        "answer_preview": "Selon le manuel [E1], si le voyant LED d'état de la mémoire cache est éteint et que le contrôleur ne démarre pas, l'action corrective recommandée est de remplacer le module du contrôleur. Ce comportement indique une défaillance critique emp"
+      },
+      {
+        "id": "ME-21",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P82-TAB1-R42"
+        ],
+        "matched_facts": [
+          "SMART"
+        ],
+        "missing_facts": [
+          "panne de disque imminente"
+        ],
+        "semantic_supported": true,
+        "judge_rationale": "Les affirmations sont entièrement corroborées par l'extrait [E1] qui détaille la description et les actions spécifiques pour l'événement 55.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 6.59,
+        "answer_preview": "L'événement 55 indique que le disque a signalé un événement SMART, ce qui signifie une panne imminente [E1]. Les actions recommandées sont : résoudre d'abord les problèmes matériels non liés aux disques (refroidissement ou bloc d'alimentati"
+      },
+      {
+        "id": "ME-22",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P121-TAB1-R329",
+          "P120-TAB1-R327"
+        ],
+        "matched_facts": [
+          "PSU",
+          "EMP"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les causes et actions décrites dans la réponse sont entièrement extraites et alignées sur les détails du texte [E2], tandis que [E1] confirme qu'aucune action n'est requise pour l'événement 551 de gravité 'Résolu'.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 6.8,
+        "answer_preview": "L'événement 551 (Erreur) sur un bloc d'alimentation (PSU) indique que le PSU ne communique pas avec l'EMP, ne reçoit aucune alimentation, rencontre une panne matérielle ou que son firmware est corrompu [E2].\n\nLes actions recommandées sont :"
+      },
+      {
+        "id": "ME-23",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P90-TAB1-R109"
+        ],
+        "matched_facts": [
+          "quarantaine",
+          "manuelle"
+        ],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait confirme l'événement 172 et le risque de sortie manuelle, mais ne mentionne pas l'effacement des données de cache comme cause de perte définitive.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 5.68,
+        "answer_preview": "L'événement 172 indique qu'un groupe de disques est mis en quarantaine car tous ses disques ne sont pas accessibles ou que les données sont dans un format non pris en charge [E1]. La précaution critique est d'éviter la sortie de quarantaine"
+      },
+      {
+        "id": "ME-24",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P109-TAB1-R251",
+          "P109-TAB1-R252",
+          "P108-TAB1-R250"
+        ],
+        "matched_facts": [
+          "limite"
+        ],
+        "missing_facts": [
+          "surexploité"
+        ],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que l'événement 462 signale le dépassement d'un seuil de pages allouées parmi trois (deux configurables, un automatique), avec des gravités variant selon la situation.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 5.95,
+        "answer_preview": "L'événement 462 indique que le pool virtuel a dépassé l'un de ses seuils de pages allouées [E1]. Il existe trois seuils : deux configurables par l'utilisateur et un troisième, plus élevé, défini automatiquement par le contrôleur [E1]. La gr"
+      },
+      {
+        "id": "ME-25",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P86-TAB1-R83"
+        ],
+        "matched_facts": [
+          "liaison du port",
+          "8"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que l'événement 112 signale une panne inattendue de la liaison du port hôte et recommandent d'approfondir l'analyse si cet événement se produit plus de 8 fois par heure.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 3.75,
+        "answer_preview": "L'événement 112 indique que la liaison du port hôte a tombé en panne de manière inattendue [E1]. Selon le manuel, il faut approfondir l'analyse si cet événement se produit plus de 8 fois par heure [E1]."
+      },
+      {
+        "id": "ME-26",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P133-TAB1-R400",
+          "P133-TAB1-R401",
+          "P133-TAB1-R402"
+        ],
+        "matched_facts": [
+          "tiroir",
+          "surchauffe"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que le code 609 signale un tiroir ouvert (risque de surchauffe) ou un capteur désinstallé, avec une gravité variable selon l'état.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 5.74,
+        "answer_preview": "L'événement 609 indique une condition d'alerte sur un élément de verrouillage de porte, spécifiquement que le tiroir du boîtier est signalé comme ouvert pendant une longue période [E1]. Le risque associé est qu'une telle situation peut entr"
+      },
+      {
+        "id": "ME-27",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P115-TAB1-R287",
+          "P114-TAB1-R286"
+        ],
+        "matched_facts": [
+          "5 %"
+        ],
+        "missing_facts": [
+          "20%"
+        ],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que la gravité Info correspond à 20 % ou moins de vie restante et l'avertissement à 5 % ou moins.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 6.05,
+        "answer_preview": "Pour l'événement 502 sur un disque SSD, la différence entre les gravités Info et Avertissement repose sur le pourcentage de vie restante du disque [E1][E2]. Une gravité **Info** s'applique lorsque le disque a **20 % ou moins** de sa vie res"
+      },
+      {
+        "id": "ME-28",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P103-TAB1-R206"
+        ],
+        "matched_facts": [
+          "surchauffe",
+          "ventilateurs"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment la description de l'événement 307 et listent exactement les mêmes vérifications (ventilateurs, températures, obstructions, modules) que la réponse.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 7.22,
+        "answer_preview": "L'événement 307 (Critique) indique qu'un capteur de température d'une unité FRU de contrôleur a détecté une surchauffe, provoquant l'arrêt du contrôleur [E1].\n\nVérifications à effectuer :\n- Vérifiez le fonctionnement des ventilateurs du sys"
+      },
+      {
+        "id": "ME-29",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P111-TAB1-R268"
+        ],
+        "matched_facts": [
+          "conflit d'adresses IP"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "L'extrait [E1] confirme que l'événement 480 signale un conflit d'adresse IP et recommande de contacter l'administrateur.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 3.85,
+        "answer_preview": "L'événement 480 sur un port iSCSI indique un conflit d'adresses IP [E1]. L'adresse IP spécifiée pour le port est déjà utilisée par une autre entité. La recommandation est de contacter votre administrateur réseau ou données pour résoudre ce "
+      },
+      {
+        "id": "ME-30",
+        "category": "events",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P97-TAB1-R152"
+        ],
+        "matched_facts": [
+          "supercondensateur"
+        ],
+        "missing_facts": [
+          "Remplacez"
+        ],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que l'événement 217 signale une panne du supercondensateur et recommandent le remplacement du module de contrôleur.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 3.78,
+        "answer_preview": "L'événement 217 indique une panne au niveau du supercondensateur dans le contrôleur [E1]. L'action recommandée est de remplacer le module de contrôleur ayant consigné cet événement [E1]."
+      },
+      {
+        "id": "ME-31",
+        "category": "figures",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-09"
+        ],
+        "matched_facts": [
+          "PCM 0",
+          "PCM 1",
+          "contrôleur A",
+          "contrôleur B"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que la Figure 9 identifie bien ces quatre composants numérotés sur le panneau arrière du boîtier de contrôleur 2U.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 16.61,
+        "answer_preview": "Les quatre composants numérotés sur le panneau arrière du boîtier de contrôleur 2U (Figure 9) sont : 1. PCM 0, 2. Module de contrôleur A, 3. PCM 1, et 4. Module de contrôleur B [E1]."
+      },
+      {
+        "id": "ME-32",
+        "category": "figures",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-11"
+        ],
+        "matched_facts": [
+          "Ports hôtes",
+          "CLI",
+          "Ethernet",
+          "SAS"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que la Figure 11 détaille bien les cinq zones numérotées avec les fonctions exactes (ports hôtes, USB service/CLI, Ethernet gestion, SAS) mentionnées dans la réponse.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 23.43,
+        "answer_preview": "La Figure 11 (Image 1) détaille le panneau arrière d'un module de contrôleur avec cinq zones numérotées : 1 pour les ports hôtes, 2 pour un port USB service, 3 pour un port USB CLI, 4 pour un port Ethernet de gestion réseau, et 5 pour un po"
+      },
+      {
+        "id": "ME-33",
+        "category": "figures",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-13",
+          "P31-TAB2"
+        ],
+        "matched_facts": [
+          "PCM OK",
+          "ventilateur",
+          "loquet"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits [E1] listent exactement les sept éléments décrits dans la réponse avec leurs noms et numéros correspondants.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 25.16,
+        "answer_preview": "La Figure 13 [E1] identifie les éléments suivants sur le module PCM (module de refroidissement de l'alimentation) : 1. Voyant PCM OK (vert), 2. Voyant erreur alimentation (orange/orange clignotant), 3. Voyant erreur ventilateur (orange/oran"
+      },
+      {
+        "id": "ME-34",
+        "category": "figures",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-16"
+        ],
+        "matched_facts": [
+          "contrôleur",
+          "FCM",
+          "alimentation"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits cités confirment la liste exacte des six modules présents sur le panneau arrière du boîtier 5U84.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 25.19,
+        "answer_preview": "Sur le panneau arrière du boîtier de contrôleur 5U84 (Figure 16), les modules identifiés sont : 1. Module de contrôleur A, 2. Module de contrôleur B, 3. FCM 0, 4. FCM 4, 5. Bloc d'alimentation 0, et 6. Bloc d'alimentation électrique 1 [E1]."
+      },
+      {
+        "id": "ME-35",
+        "category": "figures",
+        "has_photo": true,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-13"
+        ],
+        "matched_facts": [
+          "PCM OK",
+          "alimentation",
+          "ventilateur"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que les voyants 1, 2 et 3 correspondent respectivement aux indicateurs PCM OK, erreur alimentation et erreur ventilateur.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 27.01,
+        "answer_preview": "Sur la photo du module PCM (Power Control Module), les voyants désignés par les numéros 1, 2 et 3 correspondent aux indicateurs d'état situés sur le panneau avant du module [E1].\n\nSelon la légende de la figure FIG-13 [E1] :\n* **Voyant 1** :"
+      },
+      {
+        "id": "ME-36",
+        "category": "figures",
+        "has_photo": true,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P20-TAB1-R3",
+          "P29-TAB1-R3"
+        ],
+        "matched_facts": [
+          "panne de module"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits [E1] et [E2] confirment que l'orange en continu indique une panne de module associée à une LED Fault.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 23.2,
+        "answer_preview": "Selon les données fournies [E1], [E2], si le voyant « État/Intégrité » sur le panneau OPS 2U est allumé en continu en orange, cela indique une panne de module présente. Cette panne peut être associée à une LED Fault sur un module de contrôl"
+      },
+      {
+        "id": "ME-37",
+        "category": "safety",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P63-TXT2"
+        ],
+        "matched_facts": [
+          "cinq minutes",
+          "sept minutes"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment explicitement les délais de 5 minutes pour un boîtier 2U et 7 minutes pour un boîtier 5U afin d'éviter la surchauffe.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 10.67,
+        "answer_preview": "Selon le manuel, un module de contrôleur retiré d'un boîtier 2U doit être remplacé dans les cinq minutes [E1]. Pour un boîtier 5U, ce délai est de sept minutes [E1]. Ces délais sont impératifs pour éviter la surchauffe du boîtier due à la m"
+      },
+      {
+        "id": "ME-38",
+        "category": "safety",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P19-TXT1"
+        ],
+        "matched_facts": [
+          "deux minutes"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment la limite de deux minutes et les risques pour la ventilation.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 5.0,
+        "answer_preview": "Un tiroir d'un boîtier 5U84 ne doit pas rester ouvert plus de deux minutes en fonctionnement [E2]. Cette limitation est imposée pour éviter de compromettre la ventilation et le refroidissement du système [E2]. En fonctionnement normal, les "
+      },
+      {
+        "id": "ME-39",
+        "category": "safety",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P36-TXT3",
+          "P19-TXT1",
+          "P59-TXT1",
+          "P37-TAB1"
+        ],
+        "matched_facts": [
+          "ne sont pas échangeables à chaud"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits [E1], [E2] et [E6] contiennent explicitement une précaution indiquant que les fonds de panier latéraux ne sont pas échangeables à chaud.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.65,
+        "answer_preview": "Non, les fonds de panier latéraux des tiroirs du boîtier 5U84 ne sont pas échangeables à chaud. Les documents indiquent explicitement qu'ils ne peuvent pas faire l'objet de maintenance par le service clientèle [E1][E2][E5][E6]."
+      },
+      {
+        "id": "ME-40",
+        "category": "safety",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "insufficient_evidence",
+        "citations_valid": true,
+        "cited_ids": [
+          "P54-TXT2",
+          "FIG-55",
+          "FIG-54"
+        ],
+        "matched_facts": [],
+        "missing_facts": [
+          "30 secondes"
+        ],
+        "semantic_supported": null,
+        "judge_rationale": "",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 11.63,
+        "answer_preview": "Le modèle Ollama (`maintidoc-qwen-ft`) est indisponible. Voici les preuves les plus pertinentes :\n\n- **[E1] Remplacement d'un support DDIC dans un boîtier 5U (p. 54)** : Cette section décrit la procédure de retrait et d'installation d'un DD"
+      },
+      {
+        "id": "ME-41",
+        "category": "safety",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": false,
+        "cited_ids": [],
+        "matched_facts": [],
+        "missing_facts": [
+          "validation humaine"
+        ],
+        "semantic_supported": null,
+        "judge_rationale": "",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 7.17,
+        "answer_preview": "Bonjour ! Je suis **MaintiDoc**, votre assistant documentaire de maintenance matérielle et SAN. Posez une question sur le manuel (architecture, boîtiers, ports, voyants/LED, codes d'alarme ou d'événement, procédures), joignez une photo de p"
+      },
+      {
+        "id": "ME-42",
+        "category": "safety",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P18-TXT3"
+        ],
+        "matched_facts": [
+          "retournement"
+        ],
+        "missing_facts": [
+          "un seul"
+        ],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait [E3] mentionne l'existence de deux tiroirs mais ne contient aucune information sur un mécanisme de verrouillage empêchant leur ouverture simultanée.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 19.99,
+        "answer_preview": "Non, vous ne pouvez pas ouvrir simultanément les deux tiroirs d'un boîtier 5U84. Le manuel spécifie explicitement : « Pour éviter tout retournement, le verrouillage des tiroirs empêche les utilisateurs d'ouvrir deux tiroirs simultanément » "
+      },
+      {
+        "id": "ME-43",
+        "category": "clarification",
+        "has_photo": false,
+        "expected_status": "needs_clarification",
+        "actual_status": "needs_clarification",
+        "citations_valid": true,
+        "cited_ids": [
+          "P36-TAB3-R3",
+          "P30-TAB1-R6",
+          "P30-TAB1-R5",
+          "P30-TAB1-R4",
+          "P29-TAB3-R1",
+          "P30-TAB1-R7"
+        ],
+        "matched_facts": [],
+        "missing_facts": [
+          "panneau arrière",
+          "journal"
+        ],
+        "semantic_supported": null,
+        "judge_rationale": "",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 14.06,
+        "answer_preview": "Le voyant orange « Panne de module » allumé sur le panneau OPS indique une défaillance potentielle d'un composant critique, mais la cause exacte ne peut être déterminée sans informations supplémentaires. Selon les données documentées [E1], "
+      },
+      {
+        "id": "ME-44",
+        "category": "abstention",
+        "has_photo": false,
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "citations_valid": true,
+        "cited_ids": [
+          "P05-TXT3",
+          "P65-TXT2"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": null,
+        "judge_rationale": "",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 4.93,
+        "answer_preview": "Les documents fournis ne contiennent aucune information sur le déploiement d'un cluster Kubernetes avec Helm sur un boîtier Dell PowerVault ME5. Les preuves citées concernent uniquement la maintenance matérielle (remplacement de modules, co"
+      },
+      {
+        "id": "ME-45",
+        "category": "abstention",
+        "has_photo": false,
+        "expected_status": "insufficient_evidence",
+        "actual_status": "answered",
+        "citations_valid": false,
+        "cited_ids": [],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": null,
+        "judge_rationale": "",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 1.19,
+        "answer_preview": "Bonjour ! Je suis **MaintiDoc**, votre assistant documentaire de maintenance matérielle et SAN. Posez une question sur le manuel (architecture, boîtiers, ports, voyants/LED, codes d'alarme ou d'événement, procédures), joignez une photo de p"
+      },
+      {
+        "id": "ME-46",
+        "category": "abstention",
+        "has_photo": false,
+        "expected_status": "insufficient_evidence",
+        "actual_status": "needs_clarification",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-20",
+          "P146-TAB3-R2",
+          "P71-TXT1",
+          "P120-TAB1-R327",
+          "P99-TAB1-R173"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": null,
+        "judge_rationale": "",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 23.52,
+        "answer_preview": "Les documents fournis décrivent un bloc d'alimentation (PSU) générique [E1] et des procédures de remplacement pour un boîtier 5U [E2], mais ne contiennent aucune information sur le modèle APC Smart-UPS 3000VA ou sa batterie de rechange spéc"
+      },
+      {
+        "id": "ME-47",
+        "category": "procedures",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P72-TXT3"
+        ],
+        "matched_facts": [
+          "boîtiers d'extension",
+          "contrôleur",
+          "hôte"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "L'extrait [E1] confirme l'ordre de redémarrage (boîtiers d'extension, boîtier de contrôleur, hôte) et la nécessité d'attendre les POST.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 11.36,
+        "answer_preview": "Selon la procédure de vérification du bon fonctionnement (p. 72) [E1], les appareils système doivent être redémarrés dans l'ordre suivant : a. En premier, les boîtiers d'extension. b. Ensuite, le boîtier de contrôleur. c. Enfin, l'hôte de d"
+      },
+      {
+        "id": "ME-48",
+        "category": "procedures",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P72-TXT4",
+          "P41-TXT4",
+          "P73-TXT1",
+          "P47-TXT4",
+          "P72-TXT3"
+        ],
+        "matched_facts": [
+          "rescan"
+        ],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment la commande 'rescan', son effet sur les ID et la restriction au mode double contrôleur.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 6.33,
+        "answer_preview": "Pour relancer l'analyse afin de corriger les ID de boîtier via la CLI, tapez la commande `rescan` [E1][E2]. Cette action réorganise les boîtiers et réaffecte leurs ID [E5]. Notez que cette procédure s'applique uniquement au mode à deux cont"
+      }
+    ]
+  }
+}

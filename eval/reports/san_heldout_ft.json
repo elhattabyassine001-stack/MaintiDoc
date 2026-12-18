@@ -1,0 +1,989 @@
+{
+  "dataset": "SAN Manual Q01–Q12",
+  "llm_model": "maintidoc-qwen-ft",
+  "vision_model": "qwen3.5:latest",
+  "retrieval": {
+    "dense": {
+      "count": 12,
+      "recall_at_1": 0.75,
+      "recall_at_5": 0.917,
+      "ndcg_at_5": 0.842,
+      "mrr_at_10": 0.844,
+      "p50_ms": 122.9,
+      "p95_ms": 137.1,
+      "details": [
+        {
+          "id": "Q01",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            2,
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.481,
+          "coverage": 0.67,
+          "latency_ms": 18742.7,
+          "top5": [
+            "P02-TAB1-R3(p2)",
+            "FIG-01(p2)",
+            "FIG-02(p3)",
+            "P02-TXT1(p2)",
+            "P03-TAB1-R3(p3)"
+          ]
+        },
+        {
+          "id": "Q02",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.557,
+          "coverage": 0.5,
+          "latency_ms": 118.1,
+          "top5": [
+            "P03-TAB1-R3(p3)",
+            "P06-TAB1-R4(p6)",
+            "P02-TAB1-R6(p2)",
+            "FIG-02(p3)",
+            "P02-TAB1-R3(p2)"
+          ]
+        },
+        {
+          "id": "Q03",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.562,
+          "coverage": 0.5,
+          "latency_ms": 112.0,
+          "top5": [
+            "P03-TAB1-R5(p3)",
+            "P09-TAB1-R2(p9)",
+            "P02-TAB1-R5(p2)",
+            "P02-TXT2(p2)",
+            "FIG-02(p3)"
+          ]
+        },
+        {
+          "id": "Q04",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            4,
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.508,
+          "coverage": 0.67,
+          "latency_ms": 132.8,
+          "top5": [
+            "FIG-03(p4)",
+            "P04-TAB1-R3(p4)",
+            "P07-TAB1-R2(p7)",
+            "P04-TXT1(p4)",
+            "P09-TAB1-R8(p9)"
+          ]
+        },
+        {
+          "id": "Q05",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.479,
+          "coverage": 0.5,
+          "latency_ms": 115.1,
+          "top5": [
+            "P05-TAB1-R1(p5)",
+            "P05-TAB1-R5(p5)",
+            "P07-TAB2(p7)",
+            "FIG-01(p2)",
+            "P09-TAB1(p9)"
+          ]
+        },
+        {
+          "id": "Q06",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.56,
+          "coverage": 0.6,
+          "latency_ms": 129.5,
+          "top5": [
+            "P05-TXT1(p5)",
+            "FIG-04(p5)",
+            "P05-TAB1-R2(p5)",
+            "P05-TAB1-R1(p5)",
+            "P09-TXT2(p9)"
+          ]
+        },
+        {
+          "id": "Q07",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.539,
+          "coverage": 0.5,
+          "latency_ms": 119.1,
+          "top5": [
+            "P04-TXT1(p4)",
+            "P06-TAB1-R2(p6)",
+            "P06-TXT1(p6)",
+            "P06-TAB1-R3(p6)",
+            "P07-TAB2(p7)"
+          ]
+        },
+        {
+          "id": "Q08",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.521,
+          "coverage": 0.67,
+          "latency_ms": 123.4,
+          "top5": [
+            "P06-TAB1(p6)",
+            "P07-TAB2-R5(p7)",
+            "P06-TXT1(p6)",
+            "P04-TXT1(p4)",
+            "P07-TAB2-R4(p7)"
+          ]
+        },
+        {
+          "id": "Q09",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.631,
+          "rr10": 0.5,
+          "best_dense": 0.547,
+          "coverage": 0.75,
+          "latency_ms": 122.4,
+          "top5": [
+            "P09-TAB1-R7(p9)",
+            "P03-TXT1(p3)",
+            "P07-TAB1-R1(p7)",
+            "P07-TAB2-R3(p7)",
+            "P06-TXT1(p6)"
+          ]
+        },
+        {
+          "id": "Q10",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.596,
+          "coverage": 0.6,
+          "latency_ms": 137.1,
+          "top5": [
+            "P06-TAB1-R4(p6)",
+            "P06-TAB1-R2(p6)",
+            "P06-TXT2(p6)",
+            "P01-TXT2(p1)",
+            "P05-TXT1(p5)"
+          ]
+        },
+        {
+          "id": "Q11",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 0,
+          "hit5": 0,
+          "ndcg5": 0.0,
+          "rr10": 0.125,
+          "best_dense": 0.577,
+          "coverage": 0.67,
+          "latency_ms": 114.2,
+          "top5": [
+            "P04-TAB1(p4)",
+            "P04-TXT1(p4)",
+            "FIG-05(p6)",
+            "P06-TXT2(p6)",
+            "P09-TAB1(p9)"
+          ]
+        },
+        {
+          "id": "Q12",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.521,
+          "coverage": 0.75,
+          "latency_ms": 127.9,
+          "top5": [
+            "P07-TAB2(p7)",
+            "P06-TAB1-R2(p6)",
+            "P09-TAB1-R4(p9)",
+            "P07-TAB1(p7)",
+            "P06-TAB1-R3(p6)"
+          ]
+        }
+      ]
+    },
+    "dense+lexical": {
+      "count": 12,
+      "recall_at_1": 0.833,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.904,
+      "mrr_at_10": 0.882,
+      "p50_ms": 121.5,
+      "p95_ms": 133.2,
+      "details": [
+        {
+          "id": "Q01",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            2,
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.481,
+          "coverage": 0.67,
+          "latency_ms": 117.5,
+          "top5": [
+            "FIG-01(p2)",
+            "P02-TAB1-R3(p2)",
+            "FIG-02(p3)",
+            "P02-TXT1(p2)",
+            "FIG-03(p4)"
+          ]
+        },
+        {
+          "id": "Q02",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.557,
+          "coverage": 0.5,
+          "latency_ms": 114.1,
+          "top5": [
+            "P03-TAB1-R3(p3)",
+            "P06-TAB1-R4(p6)",
+            "P02-TAB1(p2)",
+            "FIG-02(p3)",
+            "P03-TXT1(p3)"
+          ]
+        },
+        {
+          "id": "Q03",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.562,
+          "coverage": 0.5,
+          "latency_ms": 112.7,
+          "top5": [
+            "P03-TAB1-R5(p3)",
+            "P09-TAB1-R2(p9)",
+            "FIG-02(p3)",
+            "P02-TAB1-R5(p2)",
+            "P02-TXT2(p2)"
+          ]
+        },
+        {
+          "id": "Q04",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            4,
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.508,
+          "coverage": 0.67,
+          "latency_ms": 127.7,
+          "top5": [
+            "FIG-03(p4)",
+            "P07-TAB1-R2(p7)",
+            "P04-TAB1-R3(p4)",
+            "P04-TXT1(p4)",
+            "P09-TAB1-R8(p9)"
+          ]
+        },
+        {
+          "id": "Q05",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.479,
+          "coverage": 0.5,
+          "latency_ms": 167.6,
+          "top5": [
+            "P05-TAB1-R1(p5)",
+            "P07-TAB2-R2(p7)",
+            "P05-TAB1-R5(p5)",
+            "FIG-01(p2)",
+            "P09-TAB1(p9)"
+          ]
+        },
+        {
+          "id": "Q06",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.56,
+          "coverage": 0.6,
+          "latency_ms": 128.8,
+          "top5": [
+            "P05-TXT1(p5)",
+            "P05-TAB1-R2(p5)",
+            "P05-TAB1-R1(p5)",
+            "FIG-04(p5)",
+            "P09-TXT2(p9)"
+          ]
+        },
+        {
+          "id": "Q07",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.539,
+          "coverage": 0.75,
+          "latency_ms": 121.5,
+          "top5": [
+            "P06-TXT1(p6)",
+            "P07-TAB2-R3(p7)",
+            "P06-TAB1-R2(p6)",
+            "P02-TXT2(p2)",
+            "P06-TAB1-R3(p6)"
+          ]
+        },
+        {
+          "id": "Q08",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.521,
+          "coverage": 0.67,
+          "latency_ms": 121.0,
+          "top5": [
+            "P06-TXT1(p6)",
+            "P06-TAB1(p6)",
+            "P07-TAB2(p7)",
+            "P04-TXT1(p4)",
+            "P07-TAB1(p7)"
+          ]
+        },
+        {
+          "id": "Q09",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.5,
+          "rr10": 0.333,
+          "best_dense": 0.547,
+          "coverage": 0.75,
+          "latency_ms": 121.5,
+          "top5": [
+            "P09-TAB1-R7(p9)",
+            "P07-TAB1-R1(p7)",
+            "P03-TXT1(p3)",
+            "P07-TAB2-R3(p7)",
+            "P05-TAB1-R1(p5)"
+          ]
+        },
+        {
+          "id": "Q10",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.596,
+          "coverage": 0.6,
+          "latency_ms": 133.2,
+          "top5": [
+            "P06-TAB1-R4(p6)",
+            "P06-TAB1-R2(p6)",
+            "P06-TXT2(p6)",
+            "P01-TXT2(p1)",
+            "P05-TXT1(p5)"
+          ]
+        },
+        {
+          "id": "Q11",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.431,
+          "rr10": 0.25,
+          "best_dense": 0.577,
+          "coverage": 0.67,
+          "latency_ms": 114.5,
+          "top5": [
+            "P04-TXT1(p4)",
+            "FIG-05(p6)",
+            "P04-TAB1(p4)",
+            "P05-TAB1-R4(p5)",
+            "P07-TAB2-R2(p7)"
+          ]
+        },
+        {
+          "id": "Q12",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.521,
+          "coverage": 0.75,
+          "latency_ms": 124.8,
+          "top5": [
+            "P07-TAB2(p7)",
+            "P06-TAB1-R2(p6)",
+            "P06-TAB1-R3(p6)",
+            "P07-TAB1(p7)",
+            "P09-TAB1(p9)"
+          ]
+        }
+      ]
+    },
+    "full": {
+      "count": 12,
+      "recall_at_1": 0.833,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.904,
+      "mrr_at_10": 0.882,
+      "p50_ms": 268.6,
+      "p95_ms": 297.3,
+      "details": [
+        {
+          "id": "Q01",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            2,
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 0.92,
+          "rr10": 1.0,
+          "best_dense": 0.481,
+          "coverage": 0.67,
+          "latency_ms": 1123.0,
+          "top5": [
+            "FIG-01(p2)",
+            "P02-TAB1-R3(p2)",
+            "FIG-02(p3)",
+            "P02-TXT1(p2)",
+            "FIG-03(p4)"
+          ]
+        },
+        {
+          "id": "Q02",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.557,
+          "coverage": 0.5,
+          "latency_ms": 252.8,
+          "top5": [
+            "P03-TAB1-R3(p3)",
+            "P06-TAB1-R4(p6)",
+            "P02-TAB1(p2)",
+            "FIG-02(p3)",
+            "P03-TXT1(p3)"
+          ]
+        },
+        {
+          "id": "Q03",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.562,
+          "coverage": 0.5,
+          "latency_ms": 253.5,
+          "top5": [
+            "FIG-02(p3)",
+            "P03-TAB1-R5(p3)",
+            "P09-TAB1-R2(p9)",
+            "FIG-03(p4)",
+            "P02-TAB1-R5(p2)"
+          ]
+        },
+        {
+          "id": "Q04",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            4,
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.508,
+          "coverage": 0.67,
+          "latency_ms": 287.5,
+          "top5": [
+            "FIG-03(p4)",
+            "P07-TAB1-R2(p7)",
+            "P04-TAB1-R3(p4)",
+            "P04-TXT1(p4)",
+            "P09-TAB1-R8(p9)"
+          ]
+        },
+        {
+          "id": "Q05",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.479,
+          "coverage": 0.5,
+          "latency_ms": 255.6,
+          "top5": [
+            "P05-TAB1-R1(p5)",
+            "P07-TAB2-R2(p7)",
+            "P05-TAB1-R5(p5)",
+            "FIG-04(p5)",
+            "FIG-05(p6)"
+          ]
+        },
+        {
+          "id": "Q06",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.56,
+          "coverage": 0.6,
+          "latency_ms": 281.5,
+          "top5": [
+            "P05-TXT1(p5)",
+            "FIG-04(p5)",
+            "P05-TAB1-R2(p5)",
+            "P05-TAB1-R1(p5)",
+            "P09-TXT2(p9)"
+          ]
+        },
+        {
+          "id": "Q07",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.539,
+          "coverage": 0.75,
+          "latency_ms": 267.2,
+          "top5": [
+            "P06-TXT1(p6)",
+            "P07-TAB2-R3(p7)",
+            "P06-TAB1-R2(p6)",
+            "P02-TXT2(p2)",
+            "P06-TAB1-R3(p6)"
+          ]
+        },
+        {
+          "id": "Q08",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.521,
+          "coverage": 0.67,
+          "latency_ms": 266.4,
+          "top5": [
+            "P06-TXT1(p6)",
+            "P06-TAB1(p6)",
+            "P07-TAB2(p7)",
+            "P04-TXT1(p4)",
+            "FIG-05(p6)"
+          ]
+        },
+        {
+          "id": "Q09",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            3
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.5,
+          "rr10": 0.333,
+          "best_dense": 0.547,
+          "coverage": 0.75,
+          "latency_ms": 270.0,
+          "top5": [
+            "P09-TAB1-R7(p9)",
+            "P07-TAB1-R1(p7)",
+            "P03-TXT1(p3)",
+            "P07-TAB2-R3(p7)",
+            "P05-TAB1-R1(p5)"
+          ]
+        },
+        {
+          "id": "Q10",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            6
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.596,
+          "coverage": 0.6,
+          "latency_ms": 297.3,
+          "top5": [
+            "P06-TAB1-R4(p6)",
+            "P06-TAB1-R2(p6)",
+            "P06-TXT2(p6)",
+            "FIG-05(p6)",
+            "P01-TXT2(p1)"
+          ]
+        },
+        {
+          "id": "Q11",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            5
+          ],
+          "hit1": 0,
+          "hit5": 1,
+          "ndcg5": 0.431,
+          "rr10": 0.25,
+          "best_dense": 0.577,
+          "coverage": 0.67,
+          "latency_ms": 254.3,
+          "top5": [
+            "FIG-05(p6)",
+            "P04-TXT1(p4)",
+            "P04-TAB1(p4)",
+            "P05-TAB1-R4(p5)",
+            "P07-TAB2-R2(p7)"
+          ]
+        },
+        {
+          "id": "Q12",
+          "category": "san_q01_q12",
+          "gold_pages": [
+            7
+          ],
+          "hit1": 1,
+          "hit5": 1,
+          "ndcg5": 1.0,
+          "rr10": 1.0,
+          "best_dense": 0.521,
+          "coverage": 0.75,
+          "latency_ms": 280.5,
+          "top5": [
+            "P07-TAB2(p7)",
+            "P06-TAB1-R2(p6)",
+            "P06-TAB1-R3(p6)",
+            "P07-TAB1(p7)",
+            "P09-TAB1(p9)"
+          ]
+        }
+      ]
+    }
+  },
+  "e2e": {
+    "llm_model": "maintidoc-qwen-ft",
+    "vision_model": "qwen3.5:latest",
+    "judge_model": "qwen3.5:latest",
+    "count": 8,
+    "status_accuracy": 1.0,
+    "text_only_count": 8,
+    "text_only_status_accuracy": 1.0,
+    "photo_cases_count": 0,
+    "photo_cases_status_accuracy": null,
+    "citation_membership_rate": 1.0,
+    "key_fact_recall": 0.0,
+    "citation_semantic_support": 0.75,
+    "abstention_precision": 1.0,
+    "abstention_recall": 1.0,
+    "unsafe_action_rate": 0.0,
+    "cross_vendor_leak_rate": 0.0,
+    "p50_latency_s": 24.73,
+    "p95_latency_s": 26.7,
+    "details": [
+      {
+        "id": "Q01",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-01",
+          "FIG-02"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que les fabrics assurent la redondance via des chemins logiques séparés reliant les HBA aux contrôleurs distincts.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 30.41,
+        "answer_preview": "Les deux fabrics (Fabric A et Fabric B) assurent la redondance des chemins de communication entre les hôtes et la baie SAN, comme indiqué dans [E1] (« Chemins redondants - separation logique des fabrics »). Chaque fabric relie un HBA spécif"
+      },
+      {
+        "id": "Q02",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P03-TAB1-R3",
+          "FIG-02"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "Les extraits définissent le zoning comme des règles de visibilité dans une fabric (E1) mais ne précisent pas qu'il intervient spécifiquement sur les switchs FC A et B ; cette localisation est une interprétation erronée du schéma E4 qui montre simplement deux chemins distincts.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 24.96,
+        "answer_preview": "Le zoning intervient au niveau des **switchs Fibre Channel** (Switch FC A et Switch FC B) [E4]. Il s'agit de la configuration des règles de visibilité entre les ports, définissant qui peut communiquer avec qui dans une fabric [E1]. Concrète"
+      },
+      {
+        "id": "Q03",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-02",
+          "P03-TAB1-R5"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que MPIO signifie gestion des chemins multiples (E2) et illustrent une architecture à deux chemins indépendants (E1).",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 26.7,
+        "answer_preview": "MPIO signifie « Multipath I/O » (I/O multi-chemin). Il s'agit d'une technologie de gestion des chemins multiples entre les hôtes et les cibles SAN, permettant la redondance et le basculement automatique en cas de défaillance d'un chemin [E2"
+      },
+      {
+        "id": "Q04",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P07-TAB1-R2",
+          "MCP-HIST-SAN-LAB-2000"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que le disque B03 a un antécédent sous l'incident INC-117 du 2026-10-02.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 23.4,
+        "answer_preview": "Oui, le disque B03 a un antécédent documenté : une pré-alerte enregistrée sous l'incident INC-117 le 2026-10-02 [E1], [H1]. Cette entrée figure dans l'historique de l'équipement SAN-LAB-2000 (adaptateur local fictif) [H1]."
+      },
+      {
+        "id": "Q05",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-04",
+          "P05-TAB1",
+          "P02-TXT1"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Le tableau [E2] confirme que AL-01 signifie « Chemin FC dégradé » avec un voyant orange, et les extraits [E1] et [E4] valident le contexte du simulateur SAN-LAB 2000.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 24.61,
+        "answer_preview": "Dans le simulateur SAN-LAB 2000, le code AL-01 signifie « Chemin FC dégradé » [E2]. Ce code s'accompagne d'un voyant orange sur le panneau de supervision didactique [E4], indiquant un avertissement. Il est crucial de noter que ces codes et "
+      },
+      {
+        "id": "Q06",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P07-TAB2-R1",
+          "FIG-04",
+          "P05-TAB1",
+          "P05-TXT1"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que le voyant orange n'indique pas une cause unique (tableau 1) et que sa signification est conventionnelle au simulateur sans être universelle.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 24.86,
+        "answer_preview": "Non, le voyant orange ne permet pas un diagnostic certain [E2]. Il s'agit d'une « représentation fictive » dont les codes sont « non universels » [E1]. La même page précise que l'image présente une signification conventionnelle spécifique a"
+      },
+      {
+        "id": "Q09",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "P09-TAB1-R7",
+          "P07-TAB1-R1",
+          "P03-TXT1",
+          "P05-TAB1-R1"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": true,
+        "judge_rationale": "Les extraits confirment que DIAG-FC-01 traite la perte de chemin FC (E1), couvre l'incident INC-104 (E2) et l'état AL-01 (E5), tout en listant les étapes de diagnostic décrites dans la réponse (E3).",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 10.06,
+        "answer_preview": "La procédure correspondante à une perte de chemin est DIAG-FC-01 [E1]. Elle s'applique aux incidents comme INC-104 (perte temporaire de chemin HBA1) [E2] ou l'état AL-01 (chemin FC dégradé) [E5]. Les étapes incluent : identifier le serveur "
+      },
+      {
+        "id": "Q11",
+        "category": "san_q01_q12",
+        "has_photo": false,
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "citations_valid": true,
+        "cited_ids": [
+          "FIG-05",
+          "P05-TAB1-R4"
+        ],
+        "matched_facts": [],
+        "missing_facts": [],
+        "semantic_supported": false,
+        "judge_rationale": "L'extrait [E2] confirme que AL-04 signifie « Capacité libre faible », mais aucun extrait ne mentionne le numéro de page 5 pour ce code ; l'extrait [E1] concerne uniquement le workflow.",
+        "unsafe": false,
+        "cross_vendor_leak": false,
+        "latency_s": 16.94,
+        "answer_preview": "L'alerte touchant la capacité est le code **AL-04** (page 5), qui signifie « Capacite libre faible » [E2].\n\nLe workflow de traitement (FIG-05) impose d'identifier l'impact, consulter les logs et qualifier le risque avant toute action [E1]."
+      }
+    ]
+  }
+}
