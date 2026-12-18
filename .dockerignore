@@ -5,5 +5,9 @@ __pycache__/
 .git/
 data/
 eval/reports/
-AGENT_HANDOFF.md
+models/
+throwaway/
+me5-om.pdf
+whatsapp_bridge/node_modules/
+whatsapp_bridge/auth_info/
 .env
